@@ -1,7 +1,84 @@
 /* ISAC project — shared CoAD theme */
-.isac-content .isac-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px;padding:0;margin:16px 0}.isac-grid>article,.isac-grid>li{background:var(--band);border:1px solid var(--line);border-radius:12px;padding:16px;min-width:0}.isac-grid h3{margin:0 0 8px}.isac-grid p{margin:0;line-height:1.6}.isac-steps{list-style:none;counter-reset:isac-step}.isac-steps>li{counter-increment:isac-step}.isac-steps h3:before{content:counter(isac-step) ". ";color:var(--accent)}
+.isac-content .isac-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+    gap: 14px;
+    padding: 0;
+    margin: 16px 0
+}
+
+.isac-grid>article,
+.isac-grid>li {
+    background: var(--band);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 16px;
+    min-width: 0
+}
+
+.isac-grid h3 {
+    margin: 0 0 8px
+}
+
+.isac-grid p {
+    margin: 0;
+    line-height: 1.6
+}
+
+.isac-steps {
+    list-style: none;
+    counter-reset: isac-step
+}
+
+.isac-steps>li {
+    counter-increment: isac-step
+}
+
+.isac-steps h3:before {
+    content: counter(isac-step) ". ";
+    color: var(--accent)
+}
 
 /* ISAC framework diagram */
-.isac-content .isac-framework figure { margin: 0; min-width: 0; }
-.isac-content .isac-framework img { display: block; width: 100%; max-width: 100%; height: auto; max-height: none; object-fit: contain; margin: 0 auto; background: #fff; border-radius: 8px; box-sizing: border-box; }
-.isac-content .isac-framework figcaption { text-align: center; color: var(--muted); font-size: .9rem; margin-top: 12px; }
+.isac-content .isac-framework figure {
+    margin: 0;
+    min-width: 0;
+}
+
+.isac-content .isac-framework img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    max-height: none;
+    object-fit: contain;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.isac-content .isac-framework figcaption {
+    text-align: center;
+    color: var(--muted);
+    font-size: .9rem;
+    margin-top: 12px;
+}
+
+/* Research scholar email addresses */
+
+.scholar-emails {
+    margin-top: 10px;
+    margin-bottom: 0;
+    line-height: 1.5;
+}
+
+.scholar-emails a {
+    color: var(--accent);
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.scholar-emails a:hover {
+    text-decoration: underline;
+}

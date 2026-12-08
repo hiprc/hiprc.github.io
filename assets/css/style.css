@@ -1007,3 +1007,122 @@ html:not([data-theme="dark"]) {
 html:not([data-theme="dark"]) body {
     background-color: #EBDBCD !important;
 }
+
+/* =========================================
+   HIPRC CLASSIC LIGHT THEME - GLOBAL
+   ========================================= */
+
+html:not([data-theme="dark"]) {
+    --bg: #EBDBCD;
+    --surface: #EBE2D9;
+    --surface-2: #E5D5C5;
+    --line: #D9C4AF;
+    --border: #D9C4AF;
+    --card: #EBE2D9;
+    --muted-bg: #E5D5C5;
+}
+
+/* Main website background */
+
+html:not([data-theme="dark"]) body,
+html:not([data-theme="dark"]) main {
+    background-color: #EBDBCD !important;
+}
+
+/* Navigation header */
+
+html:not([data-theme="dark"]) header.header {
+    background-color: #EBE2D9 !important;
+    border-bottom: 1px solid #D9C4AF !important;
+}
+
+/* Mobile navigation */
+
+html:not([data-theme="dark"]) #links {
+    background-color: #EBE2D9;
+}
+
+/* Cards and research panels */
+
+html:not([data-theme="dark"]) .card,
+html:not([data-theme="dark"]) .person,
+html:not([data-theme="dark"]) .cps-panel,
+html:not([data-theme="dark"]) .mmv-team-card,
+html:not([data-theme="dark"]) .tool,
+html:not([data-theme="dark"]) .tool-selector,
+html:not([data-theme="dark"]) .demo-card,
+html:not([data-theme="dark"]) .poster-card,
+html:not([data-theme="dark"]) .talk-card {
+    background-color: #EBE2D9 !important;
+    border-color: #D9C4AF !important;
+}
+
+/* Alternate section backgrounds */
+
+html:not([data-theme="dark"]) .alt,
+html:not([data-theme="dark"]) .section-alt,
+html:not([data-theme="dark"]) .section.alt,
+html:not([data-theme="dark"]) #posters,
+html:not([data-theme="dark"]) #talks {
+    background-color: #EBDBCD !important;
+}
+
+/* Research topic dropdowns */
+
+html:not([data-theme="dark"]) main details,
+html:not([data-theme="dark"]) main details summary {
+    background-color: #EBE2D9 !important;
+    border-color: #D9C4AF !important;
+}
+
+/* Search boxes and filters */
+
+html:not([data-theme="dark"]) input,
+html:not([data-theme="dark"]) select,
+html:not([data-theme="dark"]) textarea {
+    background-color: #F3EAE1 !important;
+    border-color: #D9C4AF !important;
+    color: #0F172A !important;
+}
+
+/* Theme switching button */
+
+html:not([data-theme="dark"]) #theme,
+html:not([data-theme="dark"]) #menu {
+    background-color: #EBE2D9 !important;
+    border-color: #D9C4AF !important;
+}
+
+/* Classic dark navy footer */
+
+html:not([data-theme="dark"]) footer {
+    background-color: #0F172A !important;
+    border-top: 1px solid #334155 !important;
+    color: #E2E8F0 !important;
+}
+
+html:not([data-theme="dark"]) footer p {
+    color: #CBD5E1 !important;
+}
+
+html:not([data-theme="dark"]) footer strong {
+    color: #F8FAFC !important;
+}
+
+html:not([data-theme="dark"]) footer a {
+    color: #93C5FD;
+}
+/* Homepage research facilities — beige light theme */
+
+html:not([data-theme="dark"]) #research-facilities {
+    background: #EADACB !important;
+    background-image: none !important;
+}
+/* Research opportunities card — warm beige styling */
+
+html:not([data-theme="dark"]) #research-opportunities {
+    background: #EAE1D7 !important;
+    background-image: none !important;
+    border: 1px solid #DCC2A7 !important;
+    border-radius: 14px !important;
+}

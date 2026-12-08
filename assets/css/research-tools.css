@@ -430,3 +430,22 @@ html[data-theme="dark"] .research-tools-page .tool-github-icon:hover {
         scroll-margin-top: 150px !important;
     }
 }
+/* Non-clickable contributor name cards */
+
+.contributor-name {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 15px !important;
+    min-height: 42px;
+    box-sizing: border-box;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 20px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--surface);
+    color: inherit;
+    white-space: nowrap;
+    cursor: default;
+}

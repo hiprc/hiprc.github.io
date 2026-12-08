@@ -93,3 +93,60 @@
     padding: 2px;
     box-sizing: border-box;
 }
+
+/* =========================================
+   Contact page - Warm beige theme
+   ========================================= */
+
+html:not([data-theme="dark"]) main,
+html:not([data-theme="dark"]) main > section {
+    background-color: #E9D9CA !important;
+}
+
+/* Remove old bluish section backgrounds */
+
+html:not([data-theme="dark"]) main section {
+    background-color: #E9D9CA !important;
+}
+
+/* Rounded contact information cards */
+
+html:not([data-theme="dark"]) main article {
+    background: #EBE2D8 !important;
+    border: 1px solid #D8BFA6 !important;
+    border-radius: 28px !important;
+    box-shadow: 0 5px 16px rgba(120, 85, 50, 0.16) !important;
+    padding: 28px !important;
+}
+
+/* Rounded Google Maps frame */
+
+main iframe {
+    border-radius: 16px !important;
+}
+
+/* Preserve dark navy footer */
+
+html:not([data-theme="dark"]) footer {
+    background: #0F172A !important;
+    color: #FFFFFF !important;
+}
+/* Restore Contact page navy hero banner */
+
+html:not([data-theme="dark"]) main > section:first-child,
+html:not([data-theme="dark"]) main > .hero {
+    background: #0F172A !important;
+    color: #FFFFFF !important;
+}
+
+html:not([data-theme="dark"]) main > section:first-child h1 {
+    color: #FFFFFF !important;
+}
+
+html:not([data-theme="dark"]) main > section:first-child p {
+    color: #CBD5E1 !important;
+}
+
+html:not([data-theme="dark"]) main > section:first-child .eyebrow {
+    color: #67E8F9 !important;
+}

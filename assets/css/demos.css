@@ -109,3 +109,155 @@ html:not([data-theme="dark"]) .demo-card {
 
     overflow: hidden;
 }
+/* =========================================
+   Demos Sidebar - Tools Page Style
+   ========================================= */
+
+.demo-page .demo-page-layout {
+    display: grid !important;
+    grid-template-columns: 220px minmax(0, 1fr) !important;
+    gap: 28px !important;
+    width: calc(100% - 48px);
+    max-width: 1420px !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+    align-items: start !important;
+    overflow: visible !important;
+}
+
+/* Sticky sidebar */
+
+.demo-page .demo-sidebar {
+    position: sticky !important;
+    top: 105px !important;
+    align-self: start;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 18px !important;
+    background: var(--surface) !important;
+    border: 1px solid var(--line) !important;
+    border-radius: 14px !important;
+}
+
+.demo-page .demo-sidebar h3 {
+    font-size: 20px !important;
+    font-weight: 700;
+    margin: 0 0 12px !important;
+}
+
+/* Sidebar menu buttons */
+
+.demo-page .demo-sidebar nav {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 12px !important;
+    position: static !important;
+    width: 100% !important;
+}
+
+.demo-page .demo-sidebar nav a {
+    display: block !important;
+    text-align: center;
+    padding: 12px 16px !important;
+    border: 1px solid #2563eb !important;
+    border-radius: 30px !important;
+    background: rgba(37, 99, 235, 0.08);
+    color: #2563eb;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.demo-page .demo-sidebar nav a:hover,
+.demo-page .demo-sidebar nav a:focus-visible {
+    background: #2563eb !important;
+    color: white !important;
+}
+
+/* Main content width */
+
+.demo-page .demo-main-content {
+    min-width: 0 !important;
+    width: 100%;
+}
+
+.demo-page .demo-main-content > .wrap {
+    width: 100% !important;
+    max-width: 1140px !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+}
+
+.demo-page .demo-main-content h1 {
+    font-size: 48px;
+    margin-top: 0;
+}
+
+/* Maintain original video card proportions */
+
+.demo-page .demo-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.demo-page .demo-card {
+    min-width: 0;
+}
+
+.demo-page .demo-card iframe {
+    display: block;
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 16 / 9;
+    max-width: 100%;
+}
+
+/* Project navigation offset */
+
+.demo-page #mmv,
+.demo-page #coad,
+.demo-page #isac {
+    scroll-margin-top: 110px !important;
+}
+
+/* Dark theme */
+
+html[data-theme="dark"] .demo-sidebar nav a {
+    color: #93c5fd;
+}
+
+/* Mobile layout */
+
+@media (max-width: 900px) {
+
+    .demo-page .demo-page-layout {
+        grid-template-columns: minmax(0, 1fr) !important;
+    }
+
+    .demo-page .demo-sidebar {
+        top: 75px !important;
+        z-index: 100;
+    }
+
+    .demo-page .demo-sidebar nav {
+        flex-direction: row !important;
+    }
+
+    .demo-page .demo-sidebar nav a {
+        flex: 1;
+        padding: 8px !important;
+    }
+
+    .demo-page #mmv,
+    .demo-page #coad,
+    .demo-page #isac {
+        scroll-margin-top: 210px !important;
+    }
+}
+
+@media (max-width: 600px) {
+    .demo-page .demo-grid {
+        grid-template-columns: 1fr;
+    }
+}
