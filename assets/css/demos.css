@@ -92,3 +92,20 @@
         padding-top: 35px !important;
     }
 }
+/* Classic HiPRC Demo Card Design - Light Theme */
+
+html:not([data-theme="dark"]) main article:has(iframe),
+html:not([data-theme="dark"]) main article:has(video),
+html:not([data-theme="dark"]) .demo-card {
+    background: #EBE2D9 !important;
+
+    border: 1px solid #D9C4AF !important;
+
+    border-radius: 28px !important;
+
+    box-shadow: 0 4px 14px rgba(145, 100, 60, 0.25);
+
+    padding: 22px;
+
+    overflow: hidden;
+}
