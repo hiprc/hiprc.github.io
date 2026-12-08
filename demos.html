@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="High Performance Real-time Computing Lab, IIT Kharagpur">
+    <title>Demos | HiPRC</title>
+    <link rel="stylesheet" href="assets/css/style.css?v=20261201-tools">
+    <script src="assets/js/main.js" defer></script>
+
+    <!-- HiPRC Global Favicon -->
+    <link rel="icon" href="images/logo/small-hiprc-logo.png?v=20261128">
+    <link rel="shortcut icon" href="images/logo/small-hiprc-logo.png?v=20261128">
+
+    <link rel="stylesheet" href="assets/css/demos.css?v=1">
+    <link rel="stylesheet" href="assets/css/content-protection.css?v=1">
+    <script src="assets/js/content-protection.js?v=1" defer></script>
+</head>
+
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="header">
+        <div class="wrap nav"><a class="brand" href="index.html"><img src="images/logo/hiprc-logo2.png"
+                    alt="HiPRC Lab"><span>HiPRC <small>IIT Kharagpur</small></span></a><button id="menu"
+                aria-expanded="false" aria-controls="links">Menu</button>
+            <nav id="links" aria-label="Main navigation"><a href="index.html">Home</a><a href="people.html">People</a><a
+                    href="research.html">Research</a><a href="publications.html">Publications</a><a
+                    href="projects.html">Projects</a><a href="HiPR_Research_Tools.html">Tools</a><a href="demos.html"
+                    aria-current="page">Demos</a><a href="conferences.html">Talks / Posters</a><a
+                    href="contact.html">Contact</a></nav><button id="theme" aria-label="Toggle dark mode"
+                aria-pressed="false">◐</button>
+        </div>
+    </header>
+    <main id="main" class="demo-page">
+        <div class="wrap">
+            <h1>Demos</h1>
+            <section id="mmv" aria-label="MMV demonstrations" style="scroll-margin-top: 100px;">
+                <h2>Implementation of Monitors and Secure Maneuvers for Semi-Autonomous Connected Vehicle Platoons (MMV)
+                </h2>
+                <div class="demo-grid">
+                    <article class="demo-card">
+                        <h3>Obstacle Avoidance and Lane Following via Lidar</h3><iframe loading="lazy"
+                            src="https://drive.google.com/file/d/1OFWj9T55iFNdFnaIrvoE-8h6Nhodjw5Q/preview"
+                            title="Obstacle Avoidance and Lane Following via Lidar — video 1" allowfullscreen></iframe>
+                        <p class="demo-description" style="margin:0;line-height:1.65;overflow-wrap:anywhere">The laser
+                            scan data from lidar provides a 360-degree view to the the vehicle, which enables it to
+                            identify obstacles in the surrounding environment. In the above video, the vehicle&#x27;s
+                            lane following algorithm is improved by the lidar which detects the boundaries, as well as
+                            the obstacle in front to perform safe lane following.</p><a
+                            href="https://drive.google.com/file/d/1OFWj9T55iFNdFnaIrvoE-8h6Nhodjw5Q/preview"
+                            target="_blank" rel="noopener noreferrer">Open video separately ↗</a>
+                    </article>
+                    <article class="demo-card">
+                        <h3>Lane Following via Camera using Deep Learning</h3><iframe loading="lazy"
+                            src="https://drive.google.com/file/d/1WEIPcOQ1aYtxnZpk5bHPpF_nGCxd4Nhk/preview"
+                            title="Lane Following via Camera using Deep Learning — video 2" allowfullscreen></iframe>
+                        <p class="demo-description" style="margin:0;line-height:1.65;overflow-wrap:anywhere">A deep
+                            convolutional neural network architecture, namely ResNet-18, is trained on lane images
+                            obtained from the car&#x27;s camera. A dataset for supervised learning was created by
+                            annotating the desired pixel location in the image where the car should move towards. The
+                            result is a model that can perform lane following through camera on both directions of the
+                            track. The training video can be found below which emphasises the accuracy of the model
+                            trained as more data was collected based on variety of conditions.</p><a
+                            href="https://drive.google.com/file/d/1WEIPcOQ1aYtxnZpk5bHPpF_nGCxd4Nhk/preview"
+                            target="_blank" rel="noopener noreferrer">Open video separately ↗</a>
+                    </article>
+                    <article class="demo-card">
+                        <h3>Lane Following via Camera using Deep Learning</h3><iframe loading="lazy"
+                            src="https://drive.google.com/file/d/1cxdCwIndofB17kZFP6Kc_G_2cPg2dun9/preview"
+                            title="Lane Following via Camera using Deep Learning — video 3" allowfullscreen></iframe>
+                        <p class="demo-description" style="margin:0;line-height:1.65;overflow-wrap:anywhere">A deep
+                            convolutional neural network architecture, namely ResNet-18, is trained on lane images
+                            obtained from the car&#x27;s camera. A dataset for supervised learning was created by
+                            annotating the desired pixel location in the image where the car should move towards. The
+                            result is a model that can perform lane following through camera on both directions of the
+                            track. The training video can be found below which emphasises the accuracy of the model
+                            trained as more data was collected based on variety of conditions.</p><a
+                            href="https://drive.google.com/file/d/1cxdCwIndofB17kZFP6Kc_G_2cPg2dun9/preview"
+                            target="_blank" rel="noopener noreferrer">Open video separately ↗</a>
+                    </article>
+                    <article class="demo-card">
+                        <h3>Emergency Braking and Collision Free Driving</h3><iframe loading="lazy"
+                            src="https://drive.google.com/file/d/1T_2tlAKHmLzUuC48MdZ_1L8JaQaTni4T/preview"
+                            title="Emergency Braking and Collision Free Driving — video 4" allowfullscreen></iframe>
+                        <p class="demo-description" style="margin:0;line-height:1.65;overflow-wrap:anywhere">Detection
+                            of an obstacle using Lidar and then braking was implemented, which was further modified into
+                            a local path planning algorithm (based on real-time lidar data) was developed to calculate
+                            motion commands (steering and throttle) for the vehicle to roam collision free autonomously
+                            in the environment. Later, the same was acheived by training a deep convolutional neural
+                            network (ResNet-18).</p><a
+                            href="https://drive.google.com/file/d/1T_2tlAKHmLzUuC48MdZ_1L8JaQaTni4T/preview"
+                            target="_blank" rel="noopener noreferrer">Open video separately ↗</a>
+                    </article>
+                    <article class="demo-card">
+                        <h3>Emergency Braking and Collision Free Driving</h3><iframe loading="lazy"
+                            src="https://drive.google.com/file/d/1D8sBMy1LPBj76HIzqpYS_OIIDe0SP8FM/preview"
+                            title="Emergency Braking and Collision Free Driving — video 5" allowfullscreen></iframe>
+                        <p class="demo-description" style="margin:0;line-height:1.65;overflow-wrap:anywhere">Detection
+                            of an obstacle using Lidar and then braking was implemented, which was further modified into
+                            a local path planning algorithm (based on real-time lidar data) was developed to calculate
+                            motion commands (steering and throttle) for the vehicle to roam collision free autonomously
+                            in the environment. Later, the same was acheived by training a deep convolutional neural
+                            network (ResNet-18).</p><a
+                            href="https://drive.google.com/file/d/1D8sBMy1LPBj76HIzqpYS_OIIDe0SP8FM/preview"
+                            target="_blank" rel="noopener noreferrer">Open video separately ↗</a>
+                    </article>
+                    <article class="demo-card">
+                        <h3>Simultaneous Localisation and Mapping (SLAM)</h3><iframe loading="lazy"
+                            src="https://drive.google.com/file/d/1R0j1KQ4RgSX8EsYcEJoCmpNQDN3FohLt/preview"
+                            title="Simultaneous Localisation and Mapping (SLAM) — video 6" allowfullscreen></iframe>
+                        <p class="demo-description" style="margin:0;line-height:1.65;overflow-wrap:anywhere">The car was
+                            driven in a customised environment with obstacles to create a map using the onboard sensors
+                            and an algorithm called SLAM. The saved map can be used for localisation, path planning and
+                            other maneuvers.</p><a
+                            href="https://drive.google.com/file/d/1R0j1KQ4RgSX8EsYcEJoCmpNQDN3FohLt/preview"
+                            target="_blank" rel="noopener noreferrer">Open video separately ↗</a>
+                    </article>
+                    <article class="demo-card">
+                        <h3>Image-Based Lane Keep Assist System</h3><iframe loading="lazy"
+                            src="https://drive.google.com/file/d/1pCbTYMSP-ZlyxXtZqR7K9e4Yatf50LV6/preview"
+                            title="Image-Based Lane Keep Assist System — video 7" allowfullscreen></iframe>
+                        <p class="demo-description" style="margin:0;line-height:1.65;overflow-wrap:anywhere">The image
+                            captured from car&#x27;s camera is passed through an image processing pipeline to obtain
+                            lane markings and find a proper a trajectory accordingly. Then, mean cross-track deviation
+                            error is calculated which is fed to a proportional-derivative-integral (PID) controller for
+                            keeping the car on the track in between the lanes.</p><a
+                            href="https://drive.google.com/file/d/1pCbTYMSP-ZlyxXtZqR7K9e4Yatf50LV6/preview"
+                            target="_blank" rel="noopener noreferrer">Open video separately ↗</a>
+                    </article>
+                    <article class="demo-card">
+                        <h3>Trajectory Tracking using Pure Pursuit</h3><iframe loading="lazy"
+                            src="https://drive.google.com/file/d/1VMxXUtm7U-DVXYqP8CKtnKOiqUk8oMFY/preview"
+                            title="Trajectory Tracking using Pure Pursuit — video 8" allowfullscreen></iframe>
+                        <p class="demo-description" style="margin:0;line-height:1.65;overflow-wrap:anywhere">The
+                            car&#x27;s position and orientation is obtained via real-time lidar data by constantly
+                            performing a localision algorithm on a saved map, where a tajectory is defined in the form
+                            of waypoints. A geometric controller, namely Pure Pursuit, is used to calculate the steering
+                            angle and velocity of the car (based on its current states) to track the specified path.</p>
+                        <a href="https://drive.google.com/file/d/1VMxXUtm7U-DVXYqP8CKtnKOiqUk8oMFY/preview"
+                            target="_blank" rel="noopener noreferrer">Open video separately ↗</a>
+                    </article>
+                    <article class="demo-card">
+                        <h3>Cooperative Adaptive Cruise Control (CACC)</h3><iframe loading="lazy"
+                            src="https://drive.google.com/file/d/1P5MRXv5pZ5cIuw0PJUtUhIPNnRUUmfZV/preview"
+                            title="Cooperative Adaptive Cruise Control (CACC) — video 9" allowfullscreen></iframe>
+                        <p class="demo-description" style="margin:0;line-height:1.65;overflow-wrap:anywhere">A two
+                            vehicle platoon was created by establishing communication between leader and follower
+                            vehicles through TCP/IP. The follower uses an ultrasonic sensor to measure the gap between
+                            itself front car and maintain a safe seperation distance, which is used along with
+                            leader&#x27;s state informations to calculate the required acceleration.</p><a
+                            href="https://drive.google.com/file/d/1P5MRXv5pZ5cIuw0PJUtUhIPNnRUUmfZV/preview"
+                            target="_blank" rel="noopener noreferrer">Open video separately ↗</a>
+                    </article>
+                    <article class="demo-card">
+                        <h3>Mitigation of Processor-level Timing Side Channel Attacks</h3><iframe loading="lazy"
+                            src="https://drive.google.com/file/d/14ncRAoYj45ZgrrwGvIFPsvM4OhJ4qLzk/preview"
+                            title="Mitigation of Processor-level Timing Side Channel Attacks — video 10"
+                            allowfullscreen></iframe>
+                        <p class="demo-description" style="margin:0;line-height:1.65;overflow-wrap:anywhere">To prevent
+                            attacks using timing-based processor side channels, we proposed multi-rate attack-aware
+                            schedule randomization. Here, we explore the aspect of both multi-rate switching strategies
+                            for safety-critical control loops and schedule randomization. This methodology provides a
+                            comprehensive approach to generate and classify schedules, as well as a runtime invoker that
+                            selects schedules strategically to prevent prolonged attacks. This method was evaluated on
+                            an ARM platform-based one-tenth-scale race car over a lane-keep assist system. The
+                            experiment demonstrates that under attack-aware schedule randomization, attack success rate
+                            becomes least.</p><a
+                            href="https://drive.google.com/file/d/14ncRAoYj45ZgrrwGvIFPsvM4OhJ4qLzk/preview"
+                            target="_blank" rel="noopener noreferrer">Open video separately ↗</a>
+                    </article>
+                    <article class="demo-card">
+                        <h3>Hardware-in-Loop (HiL)</h3><iframe loading="lazy"
+                            src="https://drive.google.com/file/d/1BAjEa_UdgftEu8KqWUak2-2HYepe_RcL/preview"
+                            title="Hardware-in-Loop (HiL) — video 14" allowfullscreen></iframe>
+                        <p class="demo-description" style="margin:0;line-height:1.65;overflow-wrap:anywhere">Real-time
+                            HiL emulation of Adaptive Cruise Control (ACC) System under Bus-Off Attack on CAN Protocol
+                            and Detection, performed on ETAS labcar. Schedule-Based Bus-Off Attack - The attacker
+                            injects the attack message into CAN synchronously with the target message at the same time.
+                            Repeated synchronous transmissions cause the transmission error count of the victim
+                            message’s source ECU to increase and gradually send the victim ECU to the bus-off mode. The
+                            timing information about the message schedule is collected by the attacker after analyzing
+                            the CAN message logs. Therefore, it remains stealthy during the attack process as it uses
+                            the same identifier and timing information as the victim message. With the victim ECU in
+                            bus-off mode, the attacker can now transmit false data messages mimicing the victim ECU. As
+                            demonstrated by our experiment with HiL setup, the ECU executing the adaptive cruise control
+                            loop becomes unstable.</p><a
+                            href="https://drive.google.com/file/d/1BAjEa_UdgftEu8KqWUak2-2HYepe_RcL/preview"
+                            target="_blank" rel="noopener noreferrer">Open video separately ↗</a>
+                    </article>
+                    <article class="demo-card">
+                        <h3>Hardware-in-Loop (HiL)</h3><iframe loading="lazy"
+                            src="https://drive.google.com/file/d/14ahKULp-3VAeEsnI1wQLsW3v1HcNuVPu/preview"
+                            title="Hardware-in-Loop (HiL) — video 15" allowfullscreen></iframe>
+                        <p class="demo-description" style="margin:0;line-height:1.65;overflow-wrap:anywhere">
+                            Schedule-based Bus-Off Attack Detection - We propose an attack-aware schedule obfuscation
+                            strateg that instruments an ECU schedule that hides the timing information of
+                            safety-critical messages, transmitted through the CAN bus, from an attacker who is
+                            attempting a schedule-based attack (SBA), like bus-off attack. In this method, we skip some
+                            job instances of a victim task. The proposed strategy also detects possible bus-off attempts
+                            while obfuscating the schedules. It also ensures that a desired performance guarantee is
+                            always ensured and none of the tasks misses their deadlines. We experimentally demonstrate
+                            this on our automotive HIL testbed, where the detector flags an attack, whenever there is a
+                            bus-off attack attempt.</p><a
+                            href="https://drive.google.com/file/d/14ahKULp-3VAeEsnI1wQLsW3v1HcNuVPu/preview"
+                            target="_blank" rel="noopener noreferrer">Open video separately ↗</a>
+                    </article>
+                    <article class="demo-card">
+                        <h3>Software-in-Loop (SiL)</h3><iframe loading="lazy"
+                            src="https://drive.google.com/file/d/1g0pQAtNXCwJf5itUmuJYDOYXyl-J6GP6/preview"
+                            title="Software-in-Loop (SiL) — video 16" allowfullscreen></iframe>
+                        <p class="demo-description" style="margin:0;line-height:1.65;overflow-wrap:anywhere">Virtual SiL
+                            testing of Adaptive Cruise Control (ACC) System designed for light-duty vehicles in IPG
+                            Carmaker 8.0 Simulator via MATALAB Simulink.</p><a
+                            href="https://drive.google.com/file/d/1g0pQAtNXCwJf5itUmuJYDOYXyl-J6GP6/preview"
+                            target="_blank" rel="noopener noreferrer">Open video separately ↗</a>
+                    </article>
+                </div>
+            </section>
+            <section id="coad" aria-label="CoAD demonstrations" style="scroll-margin-top:110px">
+                <h2>Towards Secure and Resilient Collaborative Autonomous Driving (CoAD)</h2>
+                <div class="demo-grid">
+                    <article class="demo-card">
+                        <h3>Autonomous Driving</h3><iframe loading="lazy"
+                            src="https://drive.google.com/file/d/1Y-P4eESxpG0FKA7GHG80bNwOAitExCM-/preview"
+                            title="Autonomous Driving — video 13" allowfullscreen></iframe>
+                        <p class="demo-description" style="margin:0;line-height:1.65;overflow-wrap:anywhere">Autonomous
+                            navigation on a track while performing real-time object detection and lane following using a
+                            3D depth camera.</p><a
+                            href="https://drive.google.com/file/d/1Y-P4eESxpG0FKA7GHG80bNwOAitExCM-/preview"
+                            target="_blank" rel="noopener noreferrer">Open video separately ↗</a>
+                    </article>
+                    <article class="demo-card">
+                        <h3>Wall Following</h3><iframe loading="lazy"
+                            src="https://drive.google.com/file/d/1MwTxO5snYtiY__bJCQvAIPrRmG55yC38/preview"
+                            title="Wall Following — video 11" allowfullscreen></iframe>
+                        <p class="demo-description" style="margin:0;line-height:1.65;overflow-wrap:anywhere">&quot;Wall
+                            Following&quot; navigation algorithm to autonomously travel along the outer boundary using
+                            LiDAR.</p><a
+                            href="https://drive.google.com/file/d/1MwTxO5snYtiY__bJCQvAIPrRmG55yC38/preview"
+                            target="_blank" rel="noopener noreferrer">Open video separately ↗</a>
+                    </article>
+                    <article class="demo-card">
+                        <h3>Follow the Gap</h3><iframe loading="lazy"
+                            src="https://drive.google.com/file/d/1F3L6JhXQ2OacfbDLGYwwZjHeItndfiLc/preview"
+                            title="Follow the Gap — video 12" allowfullscreen></iframe>
+                        <p class="demo-description" style="margin:0;line-height:1.65;overflow-wrap:anywhere">
+                            &quot;Follow the Gap&quot; autonomous navigation algorithm to steer through bigger gaps by
+                            detecting and avoiding obstacles in real time using LiDAR.</p><a
+                            href="https://drive.google.com/file/d/1F3L6JhXQ2OacfbDLGYwwZjHeItndfiLc/preview"
+                            target="_blank" rel="noopener noreferrer">Open video separately ↗</a>
+                    </article>
+                </div>
+            </section>
+            <section id="isac" aria-label="ISAC Platooning demonstrations">
+                <h2>RL-Based Beamforming Using JCAS for ISAC Platooning</h2>
+                <div class="isac-demo-framework">
+                    <h3>Project Framework</h3>
+
+                    <figure>
+                        <img src="images/isac/framework.png" alt="ISAC Platooning Research Framework" loading="lazy"
+                            draggable="false">
+
+                        <figcaption>
+                            RL-based joint communication and sensing
+                            framework for ISAC platooning.
+                        </figcaption>
+                    </figure>
+                </div>
+            </section>
+        </div>
+    </main>
+    <footer>
+        <div class="wrap footer">
+            <div><strong>HiPRC Lab</strong>
+                <p>Department of Computer Science & Engineering<br>Indian Institute of Technology Kharagpur<br>West
+                    Bengal, India – 721302</p>
+            </div>
+            <div><span class="footer-social-icons"
+                    style="display:inline-flex;align-items:center;gap:10px;vertical-align:middle;line-height:1"><a
+                        href="mailto:hiprc@googlegroup.com" title="Email" aria-label="Email HiPRC Lab"
+                        style="display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;vertical-align:middle">
+                        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+                            <rect width="24" height="24" rx="4" fill="#EA4335" />
+                            <path d="M4 7H20V17H4ZM4 7L12 13L20 7" fill="none" stroke="white" stroke-width="1.8"
+                                stroke-linejoin="round" />
+                        </svg></a><a
+                        href="https://www.facebook.com/people/Hiprc-High-Performance-Real-time-Computing-Lab-IIT-Kharagpur/100063831824649/"
+                        title="Facebook" aria-label="HiPRC Facebook page" target="_blank" rel="noopener noreferrer"
+                        style="display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;vertical-align:middle">
+                        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+                            <rect width="24" height="24" rx="4" fill="#1877F2" />
+                            <path fill="white"
+                                d="M14 24V14h3l.5-4H14V8c0-1 .3-2 2-2h2V2.5C17 2.2 16 2 15 2c-3 0-5 2-5 5v3H7v4h3v10z" />
+                        </svg></a><a href="https://www.linkedin.com/in/soumyajit-dey-8a07b711/" title="LinkedIn"
+                        aria-label="Dr. Soumyajit Dey - LinkedIn" target="_blank" rel="noopener noreferrer"
+                        style="display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;vertical-align:middle">
+                        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+                            <rect width="24" height="24" rx="3" fill="#0A66C2" />
+                            <path fill="white"
+                                d="M4 9h3.5v11H4zM5.75 3.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM10 9h3.4v1.5c.7-1.2 1.9-1.9 3.4-1.9 3.2 0 4.2 2 4.2 5V20h-3.5v-5.7c0-1.5-.3-2.7-1.9-2.7s-2.1 1.3-2.1 2.7V20H10z" />
+                        </svg></a></span>
+                <p>© HiPRC Lab, IIT Kharagpur</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,432 @@
+/* Research Tools — inherits HiPRC theme */
+.research-tools-page {
+    width: min(1080px, 92%);
+    margin: auto;
+    padding: 54px 0 70px;
+}
+
+.research-tools-page .page-introduction h1 {
+    font-size: clamp(34px, 4vw, 52px);
+}
+
+.research-tools-page .page-introduction p {
+    color: var(--muted);
+}
+
+.research-tools-page #tool-menu {
+    margin: 24px 0;
+    scroll-margin-top: 110px;
+}
+
+/* Research tool selection */
+
+.research-tools-page .tool-selector {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 20px 22px;
+}
+
+.research-tools-page .tool-selector h3 {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0 0 16px;
+}
+
+.research-tools-page .tool-capsules {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.research-tools-page .tool-capsule {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 130px;
+    padding: 10px 24px;
+    border: 1px solid #2563EB;
+    border-radius: 50px;
+    background: rgba(37, 99, 235, 0.08);
+    color: #2563EB;
+    font-size: 15px;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none !important;
+    transition: background 0.2s, color 0.2s;
+}
+
+.research-tools-page .tool-capsule:hover {
+    background: #2563EB;
+    color: #ffffff;
+}
+
+html[data-theme="dark"] .research-tools-page .tool-capsule {
+    color: #93C5FD;
+    border-color: #60A5FA;
+}
+
+html[data-theme="dark"] .research-tools-page .tool-capsule:hover {
+    background: #2563EB;
+    color: #ffffff;
+}
+
+.research-tools-page .tool {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: clamp(20px, 4vw, 38px);
+    margin: 24px 0;
+    scroll-margin-top: 0;
+    min-width: 0;
+}
+
+.research-tools-page .tool h2 {
+    font-size: clamp(26px, 3vw, 38px);
+}
+
+.research-tools-page .tool h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.research-tools-page .tool section {
+    margin-top: 26px;
+}
+
+.research-tools-page .tool p {
+    color: var(--muted);
+    overflow-wrap: anywhere;
+}
+
+.research-tools-page figure {
+    margin: 0;
+    background: var(--band);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 14px;
+    text-align: center;
+}
+
+.research-tools-page figure img {
+    display: block;
+    max-width: 100%;
+    max-height: 520px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    margin: auto;
+}
+
+.research-tools-page .tool-contributors ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+}
+
+.research-tools-page .tool-contributors li {
+    background: var(--band);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 7px 13px;
+}
+
+.research-tools-page .paper {
+    background: var(--band);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 16px 20px;
+}
+
+.research-tools-page .button {
+    color: white;
+    background: #2563eb;
+}
+
+/* Return to tool menu button */
+
+.research-tools-page .tool-return-container {
+    margin-top: 24px;
+    margin-bottom: 0;
+}
+
+.research-tools-page .tool-return {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px 20px;
+    border: 1px solid #2563eb;
+    border-radius: 50px;
+    background: rgba(37, 99, 235, 0.08);
+    color: #2563eb;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none !important;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+
+
+.research-tools-page .tool-return:hover {
+    background: #2563eb;
+    color: #ffffff;
+}
+
+/* Dark mode */
+
+html[data-theme="dark"] .research-tools-page .tool-return {
+    color: #93c5fd;
+    border-color: #60a5fa;
+}
+
+html[data-theme="dark"] .research-tools-page .tool-return:hover {
+    background: #2563eb;
+    color: #ffffff;
+}
+
+/* Align tool menu below the sticky header */
+
+.research-tools-page #tool-menu {
+    scroll-margin-top: 0;
+}
+/* GitHub repository icon */
+
+.research-tools-page .tool-github-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    color: #24292f;
+    background: transparent;
+    text-decoration: none !important;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.research-tools-page .tool-github-icon svg {
+    width: 32px;
+    height: 32px;
+}
+
+.research-tools-page .tool-github-icon:hover {
+    color: #2563eb;
+    transform: scale(1.1);
+}
+
+/* Dark mode */
+
+html[data-theme="dark"] .research-tools-page .tool-github-icon {
+    color: #ffffff;
+}
+
+html[data-theme="dark"] .research-tools-page .tool-github-icon:hover {
+    color: #60a5fa;
+}
+/* Clickable contributor profiles */
+
+.research-tools-page .tool-contributors li {
+    padding: 0;
+    overflow: hidden;
+}
+
+.research-tools-page .tool-contributors li a {
+    display: block;
+    padding: 8px 16px;
+    color: var(--accent);
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.2s, color 0.2s;
+}
+
+.research-tools-page .tool-contributors li a:hover {
+    background: #2563eb;
+    color: #ffffff;
+}
+/* Research tool resource links */
+
+.research-tools-page .tool-resource-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+/* Zenodo repository icon */
+
+.research-tools-page .tool-zenodo-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: transparent;
+    border: none;
+    text-decoration: none !important;
+    transition: transform 0.2s ease;
+}
+
+.research-tools-page .tool-zenodo-icon img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+}
+
+.research-tools-page .tool-zenodo-icon:hover {
+    transform: scale(1.1);
+}
+
+/* Spacing between related publications */
+
+.research-tools-page .tool-papers .paper + .paper {
+    margin-top: 16px;
+}
+
+/* Align selected research tool below the sticky header */
+
+.research-tools-page article.tool[id] {
+    scroll-margin-top: 0 !important;
+}
+
+/* ==========================================
+   Sticky Research Tools Sidebar
+   ========================================== */
+
+.research-tools-page {
+    width: min(1480px, 94%);
+    display: grid;
+    grid-template-columns: 230px minmax(0, 1fr);
+    column-gap: 30px;
+    align-items: start;
+}
+
+/* Page introduction */
+
+.research-tools-page .page-introduction {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+/* Sticky left sidebar */
+
+.research-tools-page #tool-menu {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+
+    position: sticky;
+    top: calc(var(--hiprc-header-height, 80px) + 24px);
+
+    align-self: start;
+    margin: 0;
+    min-width: 0;
+
+    max-height: calc(100vh - 130px);
+    overflow-y: auto;
+}
+
+/* Sidebar container */
+
+.research-tools-page .tool-selector {
+    padding: 22px 18px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+}
+
+.research-tools-page .tool-selector h3 {
+    font-size: 22px;
+    font-weight: 700;
+    margin: 0 0 12px;
+}
+
+.research-tools-page .tool-sidebar-label {
+    font-size: 13px;
+    color: var(--muted);
+    margin: 0 0 20px;
+}
+
+/* Vertically arranged capsule buttons */
+
+.research-tools-page .tool-capsules {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.research-tools-page .tool-capsule {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+
+    padding: 12px 18px;
+    border-radius: 50px;
+    text-align: center;
+}
+
+/* Tool details on the right */
+
+.research-tools-page .tools-section {
+    grid-column: 2;
+    grid-row: 2;
+    min-width: 0;
+}
+
+/* Correct scrolling position */
+
+.research-tools-page article.tool[id] {
+    scroll-margin-top: 0 !important;
+}
+
+/* ==========================================
+   Mobile Responsive Layout
+   ========================================== */
+
+@media (max-width: 900px) {
+
+    .research-tools-page {
+        display: block;
+        width: 92%;
+    }
+
+    .research-tools-page #tool-menu {
+        position: sticky;
+        top: var(--hiprc-header-height, 65px);
+        z-index: 20;
+        margin: 20px 0;
+        max-height: 35vh;
+    }
+
+    .research-tools-page .tool-selector {
+        padding: 14px;
+    }
+
+    .research-tools-page .tool-selector h3 {
+        display: none;
+    }
+
+    .research-tools-page .tool-sidebar-label {
+        margin-bottom: 10px;
+    }
+
+    .research-tools-page .tool-capsules {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .research-tools-page .tool-capsule {
+        width: auto;
+        min-width: 100px;
+        padding: 8px 16px;
+    }
+
+    .research-tools-page article.tool[id] {
+        scroll-margin-top: 150px !important;
+    }
+}

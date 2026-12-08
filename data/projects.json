@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Implementation of Monitors and Secure Maneuvers for Semi-Autonomous Connected Vehicle Platoons",
+    "description": "Attack detection and monitoring, hardware-in-the-loop evaluation, AUTOSAR implementation and embedded ECU prototyping.",
+    "link": "research/mmv.html",
+    "label": "MMV project",
+    "sponsor": "MeitY"
+  },
+  {
+    "title": "PySchedCL and heterogeneous CPU–GPU scheduling",
+    "description": "Research on scheduling and dispatch of OpenCL workloads across heterogeneous computing devices.",
+    "link": "research/hpc.html",
+    "label": "HPC research",
+    "sponsor": ""
+  },
+  {
+    "title": "Towards Secure and Resilient Collaborative Autonomous Driving (CoAD)",
+    "description": "An Indo-US collaborative research project focused on enhancing the security, safety, and resilience of connected and autonomous vehicles through secure collaborative perception, adversarial attack mitigation, safe controller synthesis, and attack-aware real-time scheduling.",
+    "link": "research/coad.html",
+    "label": "CoAD project",
+    "sponsor": "DST and NSF (proposed)"
+  },
+  {
+    "title": "RL-Based Beamforming Using JCAS for ISAC Platooning",
+    "description": "Reinforcement learning-based adaptive beamforming for reliable communication and effective sensing in connected vehicle platoons under changing mobility and wireless channel conditions.",
+    "link": "research/isac.html",
+    "label": "ISAC Platooning",
+    "sponsor": "Ericsson"
+  }
+]

@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="Research tools developed by the HiPRC laboratory at IIT Kharagpur.">
+    <title>Research Tools | HiPRC</title>
+    <link rel="stylesheet" href="assets/css/style.css?v=20261201-tools">
+    <script src="assets/js/main.js" defer></script>
+
+    <!-- HiPRC Global Favicon -->
+    <link rel="icon" href="images/logo/small-hiprc-logo.png?v=20261128">
+    <link rel="shortcut icon" href="images/logo/small-hiprc-logo.png?v=20261128">
+
+    <link rel="stylesheet" href="assets/css/research-tools.css?v=1">
+    <link rel="stylesheet" href="assets/css/content-protection.css?v=1">
+    <script src="assets/js/content-protection.js?v=1" defer></script>
+</head>
+
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="header">
+        <div class="wrap nav"><a class="brand" href="index.html"><img src="images/logo/hiprc-logo2.png"
+                    alt="HiPRC Lab"><span>HiPRC <small>IIT Kharagpur</small></span></a><button id="menu"
+                aria-expanded="false" aria-controls="links">Menu</button>
+            <nav id="links" aria-label="Main navigation"><a href="index.html">Home</a><a href="people.html">People</a><a
+                    href="research.html">Research</a><a href="publications.html">Publications</a><a
+                    href="projects.html">Projects</a><a href="HiPR_Research_Tools.html" aria-current="page">Tools</a><a
+                    href="demos.html">Demos</a><a href="conferences.html">Talks / Posters</a><a
+                    href="contact.html">Contact</a></nav><button id="theme" aria-label="Toggle dark mode"
+                aria-pressed="false">◐</button>
+        </div>
+    </header>
+    <main class="research-tools-page" id="main">
+        <!-- Page introduction -->
+        <section class="page-introduction">
+            <h1>Research Tools</h1>
+            <p>
+                Explore research tools developed by members of the HiPRC group.
+            </p>
+        </section>
+        <aside id="tool-menu" class="tool-sidebar">
+            <nav aria-label="Research tool navigation">
+                <div class="tool-selector">
+
+                    <h3>Select a Research Tool</h3>
+
+                    <div class="tool-capsules">
+                        <a href="#grid-vex" class="tool-capsule">GRID-VEX</a>
+                        <a href="#swss" class="tool-capsule">SWSS</a>
+<a href="#saverecs" class="tool-capsule">SaVerECS</a>
+                    </div>
+
+                </div>
+            </nav>
+        </aside>
+        <!-- Tools container -->
+        <section class="tools-section" id="tools">
+            <!-- =====================================================
+                 TOOL ENTRY
+                 Duplicate this entire article for every new tool.
+                 ===================================================== -->
+            <!-- Tool name -->
+            <article class="tool" id="grid-vex">
+                <div class="tool-header">
+                    <h2>GRID-VEX: Grid Vulnerability Exploration</h2>
+                </div>
+                <!-- Tool picture -->
+                <section class="tool-picture">
+                    <figure>
+                        <img alt="Screenshot of the CAD-POWER tool" loading="lazy"
+                            src="tool-images/GRID-VEX_ Suman Maiti.png" />
+
+                    </figure>
+                </section>
+                <!-- Contributors -->
+                <section class="tool-contributors">
+                    <h3>Contributors</h3>
+                    <ul>
+                        <li>
+                            <a href="people.html#suman-maiti">Suman Maiti</a>
+                        </li>
+                        <li>
+                            <a href="people.html#anjana-balabhaskara">Anjana B.</a>
+                        </li>
+                    </ul>
+                </section>
+                <!-- Tool description -->
+                <section class="tool-description">
+                    <h3>Tool Description</h3>
+                    <p> This power system-based tool is designed to find attack vectors for smart grid models that
+                        remain undiscovered by the detection units present in the grid. The vectors tamper the sensor
+                        and actuator data of Smart Grid. These attack vectors target specific components of the grid
+                        causing abnormal behavior like brown-outs, without getting discovered by the anomaly detectors
+                        present in the grid. We use a methodology that synthesizes attack vectors using a learning-based
+                        probabilistic engine (Reinforcement Learning (RL)) and a stochastic optimization-based formal
+                        engine (S-TaLiRo). As a first phase, an RL-based attacker agent learns to inject the most
+                        effective input load-altering attack (LAA) sequences to push the system to its transient states
+                        for an elongated period as quickly as possible without raising any alarm. The probabilistic LAA
+                        sequences thus recovered are automatically augmented in the system model. This is given as input
+                        to a well-known simulation-based falsification engine S-TaLiRo that synthesizes false data
+                        injection attack (FDIA) sequences intending to falsify the set points of the generation unit.
+                        These additional FDIA perturbations thus uncovered, are formally guaranteed to send the
+                        generator units out of synchrony with the rest of the power grid exploiting the transient
+                        characteristics induced by the RL agent while maintaining stealth. </p>
+                </section>
+                <!-- GitHub link or project URL -->
+                <section class="tool-project-link">
+                    <h3>GitHub Repository</h3>
+
+                    <a class="tool-github-icon"
+                        href="https://github.com/sumanmaiti100/Multivariate-Attack-Vector-Synthesis-based-CAD-tool"
+                        target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="View GRID-VEX on GitHub">
+
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M12 0C5.37 0 0 5.37 0 12c0
+            5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58
+            0-.29-.01-1.04-.02-2.04-3.34.72-4.04-1.61
+            -4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76
+            -1.09-.74.08-.73.08-.73 1.2.08 1.83 1.23
+            1.83 1.23 1.07 1.83 2.81 1.3 3.49.99.11
+            -.78.42-1.3.76-1.6-2.67-.3-5.47-1.33
+            -5.47-5.93 0-1.31.47-2.38 1.23-3.22
+            -.12-.3-.53-1.52.12-3.17 0 0 1.01-.32
+            3.3 1.23a11.5 11.5 0 016 0c2.29-1.55
+            3.3-1.23 3.3-1.23.65 1.65.24 2.87.12
+            3.17.76.84 1.23 1.91 1.23 3.22 0 4.61
+            -2.81 5.63-5.49 5.92.43.37.82 1.1.82
+            2.22 0 1.6-.01 2.89-.01 3.28 0 .32.22
+            .69.83.57A12 12 0 0024 12C24 5.37
+            18.63 0 12 0z" />
+                        </svg>
+
+                    </a>
+                </section>
+                <!-- Related papers -->
+                <section class="tool-papers">
+                    <h3>Papers</h3>
+                    <article class="paper">
+                        <p> Suman Maiti, Anjana Balabhaskara, Sunandan Adhikary, Ipsita Koley, and Soumyajit Dey. 2023.
+                            Targeted Attack Synthesis for Smart Grid Vulnerability Analysis. In Proceedings of the 2023
+                            ACM SIGSAC Conference on Computer and Communications Security (CCS '23). Association for
+                            Computing Machinery, New York, NY, USA, 2576–2590. https://doi.org/10.1145/3576915.3623155
+                        </p>
+                        <p> <a class="button" href="https://doi.org/10.1145/3576915.3623155" rel="noopener noreferrer"
+                                target="_blank">
+                                Read Paper </a> </p>
+                    </article>
+                    
+                    <!-- Use this when a tool has no related paper:
+                    <p>No related papers are currently available.</p>
+                    -->
+                </section>
+            </article>
+            <!-- End of tool entry -->
+            <!-- Copy another <article class="tool"> block here
+                 when adding the next tool. -->
+            <!-- SWSS Research Tool -->
+
+            <article id="swss" class="tool">
+
+                <header class="tool-header">
+                    <h2>SWSS: State-sensitive Weakly-hard Specification Synthesis</h2>
+                </header>
+
+                <!-- Tool Picture: Add later -->
+
+
+                <section class="tool-picture">
+                    <figure>
+                        <img src="tool-images/toolflow2 - Sunandan Adhikary.png" alt="SWSS tool workflow"
+                            loading="lazy">
+                    </figure>
+                </section>
+
+
+                <!-- Contributors -->
+
+                <section class="tool-contributors">
+                    <h3>Contributors</h3>
+
+                    <ul>
+                        <li>
+                            <a href="people.html#sunandan-adhikary">
+                                Sunandan Adhikary
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="people.html#akash-bhattacharya">
+                                Akash Bhattacharya
+                            </a>
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- Tool Description -->
+
+                <section class="tool-description">
+
+                    <h3>Tool Description</h3>
+
+                    <p>
+                        This tool evaluates the safety and performance of a
+                        real-time implementation of a hybrid control system
+                        under a variety of weakly hard specifications and
+                        returns their respective safety-invariant regions.
+                        This method generates a set of state-sensitive weakly
+                        hard specifications that are supported by the system's
+                        desired performance and safety specifications.
+                        It offers a scalable reachability analysis framework
+                        for determining the maximum number of missed control
+                        updates tolerated by hybrid control systems.
+                        This aids in control-scheduling and co-design for
+                        their platform implementation.
+                    </p>
+
+                </section>
+
+                <!-- GitHub and Zenodo -->
+
+                <section class="tool-project-link">
+
+                    <h3>Project Resources</h3>
+
+                    <div class="tool-resource-links">
+
+                        <a class="tool-github-icon" href="https://github.com/saverecs" target="_blank"
+                            rel="noopener noreferrer" title="GitHub" aria-label="View SWSS on GitHub">
+
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+
+                                <path d="M12 0C5.37 0 0 5.37 0 12c0
+                    5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58
+                    0-.29-.01-1.04-.02-2.04-3.34.72-4.04-1.61
+                    -4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76
+                    -1.09-.74.08-.73.08-.73 1.2.08 1.83 1.23
+                    1.83 1.23 1.07 1.83 2.81 1.3 3.49.99.11
+                    -.78.42-1.3.76-1.6-2.67-.3-5.47-1.33
+                    -5.47-5.93 0-1.31.47-2.38 1.23-3.22
+                    -.12-.3-.53-1.52.12-3.17 0 0 1.01-.32
+                    3.3 1.23a11.5 11.5 0 016 0c2.29-1.55
+                    3.3-1.23 3.3-1.23.65 1.65.24 2.87.12
+                    3.17.76.84 1.23 1.91 1.23 3.22 0 4.61
+                    -2.81 5.63-5.49 5.92.43.37.82 1.1.82
+                    2.22 0 1.6-.01 2.89-.01 3.28 0 .32.22
+                    .69.83.57A12 12 0 0024 12C24 5.37
+                    18.63 0 12 0z" />
+
+                            </svg>
+
+                        </a>
+
+                        <a class="tool-zenodo-icon" href="https://doi.org/10.5281/zenodo.21533224" target="_blank"
+                            rel="noopener noreferrer" title="Zenodo" aria-label="View SWSS on Zenodo">
+
+                            <img src="images/logo/zenodo.svg" alt="Zenodo" width="40" height="40">
+
+                        </a>
+
+                    </div>
+
+                </section>
+
+                <!-- Related Papers -->
+
+                <section class="tool-papers">
+
+                    <h3>Papers</h3>
+
+                    <article class="paper">
+
+                        <p>
+                            S. Adhikary, A. Gurung, J. Thakkar,
+                            A. B. Da Costa, S. Dey, A. Hazra,
+                            &amp; P. Dasgupta (2020).
+                            <strong>
+                                SMT-based verification of safety-critical
+                                embedded control software.
+                            </strong>
+                            <em>IEEE Embedded Systems Letters</em>,
+                            13(3), 138–141.
+                        </p>
+
+                        <p>
+                            <a class="button" href="https://doi.org/10.1109/LES.2020.3035560" target="_blank"
+                                rel="noopener noreferrer">
+                                Read Paper
+                            </a>
+                        </p>
+
+                    </article>
+
+                    <article class="paper">
+
+                        <p>
+                            S. Adhikary, A. Bhattacharya,
+                            &amp; S. Dey (2026).
+                            <strong>
+                                Synthesising State-Sensitive, Safe,
+                                Weakly Hard Specifications for Hybrid
+                                Dynamical Systems.
+                            </strong>
+                            <em>IEEE Transactions on Computer-Aided
+                                Design of Integrated Circuits and Systems
+                                (TCAD)</em>, presented at the International
+                            Conference on Embedded Software 2026.
+                        </p>
+
+                    </article>
+
+                    <p>
+                    
+                    </p>
+
+                </section>
+
+            </article>
+<article class="tool" id="saverecs">
+<div class="tool-header"><h2>SaVerECS</h2></div>
+<section class="tool-picture"><figure><img src="tool-images/saverecs.png" alt="SaVerECS SMT-based verification framework" loading="lazy" draggable="false"></figure></section>
+<section class="tool-contributors"><h3>Contributors</h3><ul><li><a href="people.html#sunandan-adhikary">Sunandan Adhikary</a></li>
+<li>Amit Gurung</li>
+<li>Jay Thakkar</li>
+<li>Antonio Bruto da Costa</li></ul></section>
+<section class="tool-description"><h3>Tool Description</h3><p><strong>SaVerECS</strong> is an SMT-based verification tool to formally guarantee the performance and safety of an embedded control software under the influence of process or measurement noises and timing uncertainties (delay, jitters), before implementing them in real-time systems. Support for <em>non-linearities in the controlled plant and the controller software</em>, <em>real-valued constraints</em> and <em>control software code as input</em>, make this tool-chain ideal for verifying real-world hybrid systems. Our tool incorporates semantic support for capturing plant specifications, timing and value-based uncertainties (noise, precision errors), and the control software code.</p></section>
+<section class="tool-project-link"><h3>GitHub Link or Project URL</h3><p><a class="tool-github-icon"
+                        href="https://github.com/saverecs"
+                        target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="View GRID-VEX on GitHub">
+
+                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M12 0C5.37 0 0 5.37 0 12c0
+            5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58
+            0-.29-.01-1.04-.02-2.04-3.34.72-4.04-1.61
+            -4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76
+            -1.09-.74.08-.73.08-.73 1.2.08 1.83 1.23
+            1.83 1.23 1.07 1.83 2.81 1.3 3.49.99.11
+            -.78.42-1.3.76-1.6-2.67-.3-5.47-1.33
+            -5.47-5.93 0-1.31.47-2.38 1.23-3.22
+            -.12-.3-.53-1.52.12-3.17 0 0 1.01-.32
+            3.3 1.23a11.5 11.5 0 016 0c2.29-1.55
+            3.3-1.23 3.3-1.23.65 1.65.24 2.87.12
+            3.17.76.84 1.23 1.91 1.23 3.22 0 4.61
+            -2.81 5.63-5.49 5.92.43.37.82 1.1.82
+            2.22 0 1.6-.01 2.89-.01 3.28 0 .32.22
+            .69.83.57A12 12 0 0024 12C24 5.37
+            18.63 0 12 0z" />
+                        </svg>
+
+                    </a></p></section>
+<section class="tool-papers"><h3>Papers</h3><article class="paper"><p>S. Adhikary, A. Gurung, J. Thakkar, A. B. Da Costa, S. Dey, A. Hazra, &amp; P. Dasgupta (2020). SMT-based verification of safety-critical embedded control software. <em>IEEE Embedded Systems Letters</em>, <em>13</em>(3), 138–141.</p><p><a class="button" href="https://doi.org/10.1109/LES.2020.3035560" target="_blank" rel="noopener noreferrer">Read Paper</a></p></article></section>
+</article>
+
+
+            <!-- End of SWSS Research Tool -->
+        </section>
+    </main>
+    <footer>
+        <div class="wrap footer">
+            <div><strong>HiPRC Lab</strong>
+                <p>Department of Computer Science & Engineering<br>Indian Institute of Technology Kharagpur<br>West
+                    Bengal, India – 721302</p>
+            </div>
+            <div><span class="footer-social-icons"
+                    style="display:inline-flex;align-items:center;gap:10px;vertical-align:middle;line-height:1"><a
+                        href="mailto:hiprc@googlegroup.com" title="Email" aria-label="Email HiPRC Lab"
+                        style="display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;vertical-align:middle">
+                        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+                            <rect width="24" height="24" rx="4" fill="#EA4335" />
+                            <path d="M4 7H20V17H4ZM4 7L12 13L20 7" fill="none" stroke="white" stroke-width="1.8"
+                                stroke-linejoin="round" />
+                        </svg></a><a
+                        href="https://www.facebook.com/people/Hiprc-High-Performance-Real-time-Computing-Lab-IIT-Kharagpur/100063831824649/"
+                        title="Facebook" aria-label="HiPRC Facebook page" target="_blank" rel="noopener noreferrer"
+                        style="display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;vertical-align:middle">
+                        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+                            <rect width="24" height="24" rx="4" fill="#1877F2" />
+                            <path fill="white"
+                                d="M14 24V14h3l.5-4H14V8c0-1 .3-2 2-2h2V2.5C17 2.2 16 2 15 2c-3 0-5 2-5 5v3H7v4h3v10z" />
+                        </svg></a><a href="https://www.linkedin.com/in/soumyajit-dey-8a07b711/" title="LinkedIn"
+                        aria-label="Dr. Soumyajit Dey - LinkedIn" target="_blank" rel="noopener noreferrer"
+                        style="display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;vertical-align:middle">
+                        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+                            <rect width="24" height="24" rx="3" fill="#0A66C2" />
+                            <path fill="white"
+                                d="M4 9h3.5v11H4zM5.75 3.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM10 9h3.4v1.5c.7-1.2 1.9-1.9 3.4-1.9 3.2 0 4.2 2 4.2 5V20h-3.5v-5.7c0-1.5-.3-2.7-1.9-2.7s-2.1 1.3-2.1 2.7V20H10z" />
+                        </svg></a></span>
+                <p>© HiPRC Lab, IIT Kharagpur</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

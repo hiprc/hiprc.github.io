@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>Safety-Critical CPS Design Verification | HiPRC</title>
+	<link rel="stylesheet" href="../assets/css/style.css?v=20261201-tools">
+	<link rel="stylesheet" href="../assets/css/research.css">
+	<script src="../assets/js/main.js" defer></script>
+
+	<!-- HiPRC Global Favicon -->
+	<link rel="icon" href="../images/logo/small-hiprc-logo.png?v=20261128">
+	<link rel="shortcut icon" href="../images/logo/small-hiprc-logo.png?v=20261128">
+	
+	<link rel="stylesheet" href="../assets/css/research-topics.css?v=2">
+	<script src="../assets/js/research-topics.js?v=2" defer></script>
+<link rel="stylesheet" href="../assets/css/content-protection.css?v=1">
+<script src="../assets/js/content-protection.js?v=1" defer></script>
+<script src="../assets/js/research-topic-layout.js?v=2" defer></script>
+</head>
+
+<body><a class="skip" href="#main">Skip to content</a>
+	<header class="header">
+		<div class="wrap nav"><a class="brand" href="../index.html"><img src="../images/logo/hiprc-logo2.png"
+					alt="HiPRC Lab"><span>HiPRC <small>IIT Kharagpur</small></span></a><button id="menu"
+				aria-expanded="false" aria-controls="links">Menu</button>
+			<nav id="links" aria-label="Main navigation"><a href="../index.html">Home</a><a
+					href="../people.html">People</a><a href="../research.html" aria-current="page">Research</a><a
+					href="../publications.html">Publications</a><a href="../projects.html">Projects</a><a href="../HiPR_Research_Tools.html">Tools</a><a
+					href="../demos.html">Demos</a><a href="../conferences.html">Talks / Posters</a><a
+					href="../contact.html">Contact</a></nav><button id="theme" aria-label="Toggle dark mode"
+				aria-pressed="false">◐</button>
+		</div>
+	</header>
+	<main id="main">
+		<section class="hero cps-hero">
+			<div class="wrap">
+				<p class="eyebrow">HiPRC / Research</p>
+				<h1>Safety-Critical CPS Design Verification</h1>
+			</div>
+		</section>
+		<div class="wrap section cps-content">
+			<nav aria-label="Breadcrumb" class="cps-crumb"><a href="../index.html">Home</a> / <a href="../research.html">Research</a> / <a href="cps.html">CPS</a>
+			</nav>
+			<section class="cps-panel">
+				<p>Safety violations and cyber-attacks due to design or implementation errors in safety-critical
+					systems are increasingly
+					common. To tackle the extremely challenging task of safety verification of such systems, many
+					industrial safety certification
+					standards, including DO178C (avionics), ISO26262 (automotive), EN50128 (railways) and
+					IEEE1228-1994 (software)
+					recommend using formal methods. Deployment of indigenous software and systems in safety-critical
+					applications has been
+					significantly impaired due to lack of in-house competence in validation and certification in
+					niche technology domains such
+					as formal methods. So, a verification approach needs to be formalized targeting recent
+					applications and
+					safety standards in various ICT domains such as aeronautics, automotive, power, nuclear,
+					railway, and space.</p>
+			</section>
+			<h2>Research topics</h2>
+			<article class="cps-panel" id="cpsver-topic1">
+				<h3 id="cpsver-topic1-header">Safety Analysis of Embedded Controllers</h3>
+				<div class="cps-topic">
+					<div id="cpsver-topic1">
+						<div>
+							<p> Control software often executes on common embedded platforms
+								to achieve the number of safety-critical tasks. These concurrent running tasks
+								introduce variability in the response
+								time of the controller software. Timing effects like sampling-jitter and actuation
+								delay, though critical to the safety
+								of the closed-loop system, are often ignored during design and analysis. There are
+								several well established
+								tools present for verification of hybrid systems. But very few tools which consider
+								these perturbations
+								when a control program runs in closed loop with some plant. None of them considers
+								controller program
+								along with non-linear plant and timing effects altogether while verifying safety of
+								the closed loop. Thatâ€™s why
+								as part of this work, a tool is to be designed, that considers Plant dynamics
+								(ODEs), Controller program and
+								noise, jitters and delays caused by the closed loop formation to verify if the closed
+								loop system holds desired
+								safety criteria. Non-Linear Systems are also considered, as the solver intended to
+								be used supports them.
+								This helps industries employing safety-critical embedded software certify if the
+								controller is safe when connected
+								in closed loop with a plant model. </p>
+						</div>
+						<div>
+							<img alt="vertool" loading="lazy" src="../images/cps/verificationFlow1.png" />
+						</div>
+					</div>
+				</div>
+			</article>
+			<article class="cps-panel" id="cpsver-topic2">
+				<h3 id="cpsver-topic2-header">Vulnerability Analysis of Safety-Critical CPS</h3>
+				<div class="cps-topic">
+					<div id="cpsver-topic2">
+						<div>
+							<p> We have developed methods to find security loopholes by analysing safety of these
+								systems as they continue to function in real world. This analysis helps understand how
+								robust the control system is towards such anomalies. Using this approach, we can as well
+								understand how an attacker functions and make it more realistic by imposing
+								real-world constraints. We can intelligently mine these system parameters that can
+								restraint
+								the accessibility of system vulnerabilities. Along with analyzing vulnerabilities we are
+								also interested in system control behaviours and how are those affected when such
+								attack scenarios arise in real world. As we are interested in provably secure such
+								systems,
+								we utilize several verification tools like <a href="https://www.rise4fun.com/">Z3</a>,
+								<a href="https://dreal.github.io/">dReal</a> to analyse system vulnerabilities.
+							</p>
+						</div>
+						<div>
+							<img alt="attackSynthTool" loading="lazy" src="../images/cps/atvecsyn.png" />
+						</div>
+					</div>
+				</div>
+			</article>
+			<p><a class="button" href="cps.html#cps-research">← Back to CPS</a></p>
+		</div>
+	</main>
+	<footer>
+		<div class="wrap footer">
+			<div><strong>HiPRC Lab</strong>
+				<p>Department of Computer Science & Engineering<br>Indian Institute of Technology Kharagpur<br>West
+					Bengal, India – 721302</p>
+			</div>
+			<div><span class="footer-social-icons" style="display:inline-flex;align-items:center;gap:10px;vertical-align:middle;line-height:1"><a href="mailto:hiprc@googlegroup.com" title="Email" aria-label="Email HiPRC Lab" style="display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;vertical-align:middle"> <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="4" fill="#EA4335"/><path d="M4 7H20V17H4ZM4 7L12 13L20 7" fill="none" stroke="white" stroke-width="1.8" stroke-linejoin="round"/></svg></a><a href="https://www.facebook.com/people/Hiprc-High-Performance-Real-time-Computing-Lab-IIT-Kharagpur/100063831824649/" title="Facebook" aria-label="HiPRC Facebook page" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;vertical-align:middle"> <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="4" fill="#1877F2"/><path fill="white" d="M14 24V14h3l.5-4H14V8c0-1 .3-2 2-2h2V2.5C17 2.2 16 2 15 2c-3 0-5 2-5 5v3H7v4h3v10z"/></svg></a><a href="https://www.linkedin.com/in/soumyajit-dey-8a07b711/" title="LinkedIn" aria-label="Dr. Soumyajit Dey - LinkedIn" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;vertical-align:middle"> <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="3" fill="#0A66C2"/><path fill="white" d="M4 9h3.5v11H4zM5.75 3.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM10 9h3.4v1.5c.7-1.2 1.9-1.9 3.4-1.9 3.2 0 4.2 2 4.2 5V20h-3.5v-5.7c0-1.5-.3-2.7-1.9-2.7s-2.1 1.3-2.1 2.7V20H10z"/></svg></a></span>
+				<p>© HiPRC Lab, IIT Kharagpur</p>
+			</div>
+		</div>
+	</footer>
+	
+</body>
+
+</html>

@@ -1,0 +1,95 @@
+.contact-grid,
+.contact-layout {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 28px
+}
+
+.contact-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 28px;
+    min-width: 0
+}
+
+.contact-card h3 {
+    margin-top: 12px
+}
+
+.contact-card p,
+.contact-card dd {
+    color: var(--muted)
+}
+
+.contact-card a {
+    font-weight: 650;
+    overflow-wrap: anywhere
+}
+
+.contact-card dt {
+    font-weight: 750;
+    margin-top: 16px
+}
+
+.contact-card dd {
+    margin: 5px 0 0
+}
+
+.contact-card address {
+    font-style: normal
+}
+
+.contact-card iframe {
+    width: 100%;
+    height: 320px;
+    border: 1px solid var(--line);
+    border-radius: 12px
+}
+
+.contact-links {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin-top: 24px
+}
+
+#positions,
+#contact {
+    scroll-margin-top: 90px
+}
+
+@media(max-width:700px) {
+
+    .contact-grid,
+    .contact-layout {
+        grid-template-columns: 1fr
+    }
+
+    .contact-card {
+        padding: 22px
+    }
+}
+/* IIT Kharagpur contact link logo */
+
+.contact-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.contact-links img.iitkgp-link-icon {
+    width: 26px !important;
+    height: 26px !important;
+    max-width: 26px !important;
+    max-height: 26px !important;
+    min-width: 26px !important;
+    object-fit: contain !important;
+    flex-shrink: 0;
+    vertical-align: middle;
+    border-radius: 3px;
+    background: #ffffff;
+    padding: 2px;
+    box-sizing: border-box;
+}

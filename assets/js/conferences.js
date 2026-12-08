@@ -1,0 +1,1 @@
+const year=document.querySelector('#poster-year');const posters=[...document.querySelectorAll('.poster')];year.addEventListener('change',()=>{let count=0;for(const p of posters){p.hidden=year.value!=='all'&&p.dataset.year!==year.value;if(!p.hidden)count++;}document.querySelector('#poster-count').textContent=`${count} poster${count===1?'':'s'}`;});

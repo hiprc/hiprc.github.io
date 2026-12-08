@@ -1,0 +1,751 @@
+[
+  {
+    "citation": "Soumyajit Dey, Ipsita Koley, Sunandan Adhikary, \"Resource Aware Synthesis of Automotive Security Primitives\", in Machine Learning and Optimization Techniques for Automotive Cyber-Physical Systems , Springer Nature Publishers, 2023",
+    "type": "Book chapter",
+    "year": "2023",
+    "links": []
+  },
+  {
+    "citation": "Gulabi Mandal, Ipsita Koley, Ayantika Chatterjee, Soumyajit Dey, \"SPlatoon: Secure Platoon with Lightweight Authenticated Encryption\", ACM Transactions on Cyber-Physical Systems (Accepted)",
+    "type": "Journal",
+    "year": "",
+    "links": []
+  },
+  {
+    "citation": "Akash Bhattacharya, Sunandan Adhikary, Ipsita Koley, Vivek Loya, Soumyajit Dey, \"Adaptive Parameterisation for Efficient Detection of False Data Injections\", ACM Transactions on Embedded Computing Systems (TECS), Volume 25, Issue 1, , Article No. 17, pp 1 - 30, 2026",
+    "type": "Journal",
+    "year": "2026",
+    "links": []
+  },
+  {
+    "citation": "Anik Roy, Ipsita Koley, Arnab Sarkar, Soumyajit Dey, \"RSU Placement Optimization for Securing Vehicle Platoon Against False Injection Attacks\", ACM Transactions on Cyber-Physical Systems Volume: , Issue , pp. - , 2025",
+    "type": "Journal",
+    "year": "2025",
+    "links": []
+  },
+  {
+    "citation": "Ashiqur Rahaman Molla, Jaishree Mayank, Arnab Sarkar, Arijit Mondal, Soumyajit Dey, \"Minimizing Backbone Ethernet Traffic for Enabling Inter-zonal Messages in Software-Defined Vehicles\", IEEE Embedded Systems Letters, (Accepted)",
+    "type": "Journal",
+    "year": "",
+    "links": []
+  },
+  {
+    "citation": "Anik Roy, Serene Banerjee, Jishnu Sadasivan, Arnab Sarkar, Soumyajit Dey, \"Causally-aware Reinforcement Learning for Joint Communication and Sensing \", IEEE Transactions on Machine Learning in Communications and Networking Volume: 3, pp. 552-567, 2025",
+    "type": "Journal",
+    "year": "2025",
+    "links": []
+  },
+  {
+    "citation": "Soumyadyuti Ghosh, Suman Maity, Soumyajit Dey and Debdeep Mukhopadhyay, \"Differentially Private Real Time Pricing Control for Smart grids\", ACM Transactions on Cyber-Physical Systems Volume: 9, Issue 2, pp. 1-30, 2025",
+    "type": "Journal",
+    "year": "2025",
+    "links": []
+  },
+  {
+    "citation": "Srijeeta Maity, Anirban Majumder, Rudrajyoti Roy, Ashish R. Hota, and Soumyajit Dey,\"Harnessing Machine Learning in Dynamic Thermal Management in Embedded CPU-GPU Platforms\", ACM Transactions on Design Automation of Electronic Systems Volume: 30, Issue 2, pp. 1-32, 2025 (Editor's Choice paper in the March–April 2025)",
+    "type": "Journal",
+    "year": "2025",
+    "links": []
+  },
+  {
+    "citation": "Sunandan Adhikary, Ipsita Koley, Sumana Ghosh, Saurav Ghosh, Soumyajit Dey, \"Revisiting Dynamic Scheduling of Control Tasks : A Performance-aware Fine-grained Approach\", IEEE Transactions on Computer Aided Design Volume: 43, Issue 11, pp. 3662-3673, 2024",
+    "type": "Journal",
+    "year": "2024",
+    "links": []
+  },
+  {
+    "citation": "Suraj Singh, Ashiqur Rahaman Molla, Arijit Mondal, Soumyajit Dey, \"Co-designing Perception-based Autonomous Systems on CPU-GPU platforms\", IEEE Embedded Systems Letters Volume 16, Issue 4, pp. 357-360, 2024",
+    "type": "Journal",
+    "year": "2024",
+    "links": []
+  },
+  {
+    "citation": "Danny Pereira, Sumana Ghosh, Soumyajit Dey, \"Multi-Stream Scheduling of Inference Pipelines on Edge Devices - a DRL Approach\", ACM Transactions on Design Automation of Electronic Systems Volume: 29, Issue 6, pp. 1-36, 2024",
+    "type": "Journal",
+    "year": "2024",
+    "links": []
+  },
+  {
+    "citation": "Danny Pereira, Anirban Ghose, Sumana Ghosh, Soumyajit Dey, \"Inferencing on Edge Devices: a Time and Space Aware Co-scheduling Approach\", ACM Transactions on Design Automation of Electronic Systems Volume: 28, Issue 3, pp. 1–33, 2023",
+    "type": "Journal",
+    "year": "2023",
+    "links": []
+  },
+  {
+    "citation": "Ipsita Koley, Soumyajit Dey, Debdeep Mukhopadhyay, Sachin Kumar Singh, Lavanya Lokesh, Shantaram Vishwanath Ghotgalkar, \"CAD support for Security and Robustness Analysis of Safety-Critical Automotive Software \", ACM Transactions on Cyber-Physical Systems Volume: 7, Issue 1, pp. 1–26, 2023",
+    "type": "Journal",
+    "year": "2023",
+    "links": []
+  },
+  {
+    "citation": "Briti Gangopadhyay, Pallab Dasgupta, Soumyajit Dey, \"Safe and Stable RL (S2RL) Driving Policies Using Control Barrier and Control Lyapunov Function\", IEEE Transactions on Intelligent Vehicles (IV), Volume 8, Issue 2, pp. 1889-1899, 2023",
+    "type": "Journal",
+    "year": "2023",
+    "links": []
+  },
+  {
+    "citation": "Sumanta Dey, Member, Anusha Mujumdar, Pallab Dasgupta, Soumyajit Dey, \"Adaptive Safety Shields for Reinforcement Learning-based Cell Shaping\", IEEE Transactions on Network and Service Management , Volume: 19, Issue 4, pp. 5034 - 5043, 2022",
+    "type": "Journal",
+    "year": "2022",
+    "links": []
+  },
+  {
+    "citation": "Anirban Ghose, and Soumyajit Dey, \"FGFS: Feature Guided Frontier Scheduling for SIMT DAGs\", The Journal of Supercomputing, Springer , Volume 78, Issue 9, pp 11702–11743, 2022",
+    "type": "Journal",
+    "year": "2022",
+    "links": []
+  },
+  {
+    "citation": "Anirban Ghose, Siddharth Singh, Vivek Kulaharia, Lokesh Dokara, Srijeeta Maity and Soumyajit Dey, \"PySchedCL: Leveraging Concurrency in Heterogeneous Data-Parallel Systems\", IEEE Transactions on Computers (TC), Volume: 71, Issue: 9, pp. 2234 - 2247, 2022",
+    "type": "Journal",
+    "year": "2022",
+    "links": []
+  },
+  {
+    "citation": "Boyapally Harishma, Paulson Mathew, Sikhar Patranabis, Urbi Chatterjee, Umang Agarwal,Manu Maheshwari, Soumyajit Dey, and Debdeep Mukhopadhyay, \"Safe is the new Smart: PUF-based Authentication for Load Modification-Resistant Smart Meters\", IEEE Transactions on Dependable and Secure Computing Volume 19, Issue 1, pp 663-680, 2022",
+    "type": "Journal",
+    "year": "2022",
+    "links": []
+  },
+  {
+    "citation": "Srijeeta Maity, Anirban Ghose, Soumyajit Dey and Swarnendu Biswa, \"Thermal Aware Adaptive Platform Management for Heterogeneous Embedded Systems\", ACM Transactions on Embedded Computing Systems (TECS), Volume 20, Issue 5s, October 2021, Article No. 97, pp 1-28, Special Issue on ESWEEK 2021",
+    "type": "Journal",
+    "year": "2021",
+    "links": []
+  },
+  {
+    "citation": "Sunandan Adhikary, Amit Gurung, Jay Thakkar, Antonio Bruto Da Costa, Soumyajit Dey, Aritra Hazra and Pallab Dasgupta, \"SMT-based Verification of Safety-Critical Embedded Control Software\", IEEE Embedded Systems Letters Volume 13, Issue 3, pp. 138-141, September 2021",
+    "type": "Journal",
+    "year": "2021",
+    "links": []
+  },
+  {
+    "citation": "Sumana Ghosh, Soumyajit Dey and Pallab Dasgupta, \"Performance-driven Post-Processing of Control Loop Execution Schedules\", ACM Transactions on Design Automation of Electronic Systems Vol. 26, Issue 2, October 2020",
+    "type": "Journal",
+    "year": "2020",
+    "links": []
+  },
+  {
+    "citation": "Rajib Lochan Jana, Soumyajit Dey, Pallab Dasgupta, Arijit Mondal, \"Automated Planning for finding Alternative Bug Traces\", IET Computers & Digital Techniques Vol. 14, Issue 6, pp. 322-335, 2020",
+    "type": "Journal",
+    "year": "2020",
+    "links": []
+  },
+  {
+    "citation": "Sumana Ghosh, Arnab Mondal, Philipp H. Kindt, Prateek Sharma, Yash Agarwal, Soumyajit Dey, Alok Kanti Deb, and Samarjit Chakraborty, \"A Programmable Open Architecture Testbed for CPS Education\", IEEE Design and Test , Vol. 37, Issue 6, December 2020",
+    "type": "Journal",
+    "year": "2020",
+    "links": []
+  },
+  {
+    "citation": "Rajib Lochan Jana, Soumyajit Dey, Pallab Dasgupta, \"A Hierarchical HVAC Control Scheme for Energy-Aware Smart Building Automation\", ACM Transactions on Design Automation of Electronic Systems, Vol. 25, Issue 4, May 2020",
+    "type": "Journal",
+    "year": "2020",
+    "links": []
+  },
+  {
+    "citation": "Saurav Kumar Ghosh, Jaffer Sheriff R C, Vibhor Jain, Soumyajit Dey,\"Reliable and Secure Design-Space-Exploration for Cyber-Physical Systems\", ACM Transactions on Embedded Computing Systems , Vol. 19, Issue 3, May 2020.",
+    "type": "Journal",
+    "year": "2020",
+    "links": []
+  },
+  {
+    "citation": "Sumana Ghosh, Soumyajit Dey and Pallab Dasgupta,\"Pattern Guided Integrated Scheduling and Routing in Multi-hop Control Networks\", ACM Transactions on Embedded Computing Systems , Volume 9, Issue 2, February 2020",
+    "type": "Journal",
+    "year": "2020",
+    "links": []
+  },
+  {
+    "citation": "Saurav Kumar Ghosh, Soumyajit Dey, Debdeep Mukhopadhyay, \"Performance, Security trade-offs in Secure control\", IEEE Embedded Systems Letters ,Volume 11, Issue 4, pp. 102-105, (2019)",
+    "type": "Journal",
+    "year": "2019",
+    "links": []
+  },
+  {
+    "citation": "Sumana Ghosh, Soumyajit Dey and Pallab Dasgupta,\"Performance and Energy aware Robust Specification of Control Execution Patterns under Dropped Samples\", IET Computers & Digital Techniques , Volume 13, Issue 6, pp. 493-504, (2019)",
+    "type": "Journal",
+    "year": "2019",
+    "links": []
+  },
+  {
+    "citation": "Rajorshee Raha, Pallab Dasgupta, Soumyajit Dey, \"Algorithmic approaches for optimizing ECU time using multi-rate sampling\", Control Theory and Technology (Springer), Volume 16, Issue 3, pp 173 - 190, (2018)",
+    "type": "Journal",
+    "year": "2018",
+    "links": []
+  },
+  {
+    "citation": "Sumana Ghosh, Soumyajit Dey and Pallab Dasgupta, \"Co-synthesis of Loop Execution Patterns for Multi-Hop Control Networks\", IEEE Embedded Systems Letters, Volume: 10, Issue 4, pp 111-114, December 2018",
+    "type": "Journal",
+    "year": "2018",
+    "links": []
+  },
+  {
+    "citation": "Anirban Ghose, Lokesh Dokara, Soumyajit Dey, Pabitra Mitra, \"A Framework for OpenCL Task Scheduling on Heterogeneous Multicore \", Parallel Processing Letters Vol. 27, No. 3-4 (2017)",
+    "type": "Journal",
+    "year": "2017",
+    "links": []
+  },
+  {
+    "citation": "Sumana Ghosh, Souradeep Dutta, Soumyajit Dey and Pallab Dasgupta, \"A Structured Methodology for Pattern based Adaptive Scheduling in Embedded Control\", ACM Transactions on Embedded Computing Systems (TECS), Volume 16, Issue 5s, September 2017, Article No. 189, Special Issue on ESWEEK 2017",
+    "type": "Journal",
+    "year": "2017",
+    "links": []
+  },
+  {
+    "citation": "Saurav Kumar Ghosh, Vishnuvardhan P, Satya Gautam Vadlamudi, Aritra Hazra, Soumyajit Dey, P. P. Chakrabarti, \"RELSPEC: A Framework for Reliability Aware Design of Component based Embedded Systems\", Design Automation for Embedded Systems (Springer) , Volume 21, Issue 1, pp 37–87, March 2017",
+    "type": "Journal",
+    "year": "2017",
+    "links": []
+  },
+  {
+    "citation": "Rajorshee Raha, Souradeep Dutta, Soumyajit Dey, Pallab Dasgupta, \"Multi-rate Sampling for Power-Performance Trade-off in Embedded Control\", IEEE Embedded Systems Letters , vol 8(4), pp 77-80 , 2016",
+    "type": "Journal",
+    "year": "2016",
+    "links": []
+  },
+  {
+    "citation": "Soumyajit Dey , Dipankar Sarkar, Anupam Basu \"A Kleene Algebra of Tagged System Actors for Reasoning about Heterogeneous Embedded Systems\", IEEE Transaction Computers , vol 62(10), pp 1917-1931, 2013",
+    "type": "Journal",
+    "year": "2013",
+    "links": []
+  },
+  {
+    "citation": "Soumyajit Dey , Dipankar Sarkar, Anupam Basu \"A Kleene Algebra of Tagged System Actors\" - IEEE Embedded Systems Letters , vol 3(1), pp 28-31, 2011",
+    "type": "Journal",
+    "year": "2011",
+    "links": []
+  },
+  {
+    "citation": "Soumyajit Dey , Dipankar Sarkar, Anupam Basu \"A Tag Machine based Performance Evaluation Method for Job-Shop Schedules\", IEEE Transaction CAD , vol 29(7), pp 1028-1041, 2010.",
+    "type": "Journal",
+    "year": "2010",
+    "links": []
+  },
+  {
+    "citation": "Soumyajit Dey , Praveen Rokkam, Anupam Basu \"Modeling and Analysis of Embedded Multimedia Applications using Colored Petri Nets\" - International Journal of Modeling, Simulation, and Scientific Computing , vol 2(2), 2011, World Scientific Publishing.",
+    "type": "Journal",
+    "year": "2011",
+    "links": []
+  },
+  {
+    "citation": "Arijit Mukhopadhyay, Monojit Choudhury, Soumen Chakraborty, Anirban Lahiri, Soumyajit Dey , Anupam Basu \"Shruti - An Embedded Text to Speech System for Indian Languages\", IEE Proceedings on Software Engineering , April 2006, Vol 153-(2), pp 75-79.",
+    "type": "Journal",
+    "year": "2006",
+    "links": []
+  },
+  {
+    "citation": "Arkaprava Sain, Sunandan Adhikary and Soumyajit Dey, \"Job-Level Delay Injection for Mitigating Schedule-Based Attacks in Real-Time Systems\", EMSOFT 2026 (Extended Abstract)",
+    "type": "Conference",
+    "year": "2026",
+    "links": []
+  },
+  {
+    "citation": "Suman Maiti, Anirban Das, Soumyadyuti Ghosh, Soumyajit Dey, Debdeep Mukhopadhyay, \"A Learning-Enabled Framework for Profit-Driven Attack Synthesis in Electricity Markets\", SPACE 2026",
+    "type": "Conference",
+    "year": "2026",
+    "links": []
+  },
+  {
+    "citation": "Suman Maiti, Anjana B., Sunandan Adhikary, Soumyajit Dey, \"Game-Theoretic Adaptive Voltage Threshold Tuning Against HVAC Based Load Demand Variations\", IEEE IECON 2026",
+    "type": "Conference",
+    "year": "2026",
+    "links": []
+  },
+  {
+    "citation": "Suman Maiti, Sunandan Adhikary, Somnath Hazra, Soumyajit Dey, \"Mitigating Cyber-Physical Attacks in Smart Grids: A Learner Verifier Architecture\", IEEE IECON 2026",
+    "type": "Conference",
+    "year": "2026",
+    "links": []
+  },
+  {
+    "citation": "Sunandan Adhikary, Ipsita Koley, Shuvam Saha, Soumyadeep Das, Soumyajit Dey, \"ESOC: An Attack-aware Schedule Optimisation Strategy for CAN-based systems\", EMSOFT LBR Track 2026",
+    "type": "Conference",
+    "year": "2026",
+    "links": []
+  },
+  {
+    "citation": "Sunandan Adhikary, Akash Bhattacharya, Soumyajit Dey, \"Synthesising State-Sensitive Safe Weakly Hard Specifications for Hybrid Control Systems\", EMSOFT 2026",
+    "type": "Conference",
+    "year": "2026",
+    "links": []
+  },
+  {
+    "citation": "Soumyadyuti Ghosh, Eduardo Chielle, Michail Maniatakos, Soumyajit Dey and Debdeep Mukhopadhyay, \"HARP: Privacy-Preserving High-Accuracy Real-Time Pricing with Precise Encrypted Inverse for Smart Grids\", ESORICS 2026",
+    "type": "Conference",
+    "year": "2026",
+    "links": []
+  },
+  {
+    "citation": "Ishan Sahu, Somnath Hazra, Somak Aditya, Soumyajit Dey, \"AD2: Analysis and Detection of Adversarial Threats in Visual Perception for End-to-End Autonomous Driving Systems\", IEEE WACV 2026",
+    "type": "Conference",
+    "year": "2026",
+    "links": []
+  },
+  {
+    "citation": "Ashiqur Rahaman Molla, Jaishree Mayank, Arnab Sarkar, Arijit Mondal, and Soumyajit Dey, \"Optimal Frame Aggregation and Routing For Zonal SDVs With TSN Backbone and CAN-based Zones\" ISVLSI 2026",
+    "type": "Conference",
+    "year": "2026",
+    "links": []
+  },
+  {
+    "citation": "Ram Mohan Chowdary Kota, Jaishree Mayank, Ashiqur Rahaman Molla, Arnab Sarkar, Arijit Mondal, Soumyajit Dey, \"Optimal Real-time Inter-zone Message Communication via Ethernet Backbone in Software Defined Vehicles\", MEMOCODE 2025",
+    "type": "Conference",
+    "year": "2025",
+    "links": []
+  },
+  {
+    "citation": "Ashiqur Rahaman Molla, Jaishree Mayank, Arnab Sarkar, Arijit Mondal, Soumyajit Dey, \"Minimizing Backbone Ethernet Traffic for Enabling Inter-zonal Messages in Software-Defined Vehicles\", CODES+ISSS 2025",
+    "type": "Conference",
+    "year": "2025",
+    "links": []
+  },
+  {
+    "citation": "Somnath Hazra, Pallab Dasgupta, Soumyajit Dey, \"Incentivizing Safer Actions in Policy Optimization for Constrained Reinforcement Learning\", IJCAI 2025",
+    "type": "Conference",
+    "year": "2025",
+    "links": []
+  },
+  {
+    "citation": "Soumyadyuti Ghosh, Boyapalli Harishma, Ajith Suresh, Arpita Patra, Soumyajit Dey, Debdeep Mukhopadhyay,\" Pay What You Spend! Privacy-Aware Real-Time Pricing with High Precision IEEE 754 Floating Point Division\", ASIACCS 2025",
+    "type": "Conference",
+    "year": "2025",
+    "links": []
+  },
+  {
+    "citation": "Akash Bhattacharya, Suraj Singh, Sunandan Adhikary and Soumyajit Dey,\"Detecting Stealthy False Data Injections on Cyber-Physical Systems using Temporal Distance Metrics”, ICCPS 2025",
+    "type": "Conference",
+    "year": "2025",
+    "links": []
+  },
+  {
+    "citation": "Anik Roy, Varuni Reddy, Somnath Hazra, Serene Banerjee, Arnab Sarkar and Soumyajit Dey, \"Adaptive Beamforming for Connected Vehicles – A Co-simulation Framework”, ICCPS 2025",
+    "type": "Conference",
+    "year": "2025",
+    "links": []
+  },
+  {
+    "citation": "Arkaprava Sain, Sunandan Adhikary, Ipsita Koley, Soumyajit Dey, \"MAARS: Multi-Rate Attack-Aware Randomized Scheduling for Securing Real-time Systems\", ICCPS 2025",
+    "type": "Conference",
+    "year": "2025",
+    "links": []
+  },
+  {
+    "citation": "Somnath Hazra, Pallab Dasgupta, Soumyajit Dey, \"Tackling Uncertainties in Multi-Agent Reinforcement Learning through Integration of Agent Termination Dynamics\", AAMAS 2025",
+    "type": "Conference",
+    "year": "2025",
+    "links": []
+  },
+  {
+    "citation": "Sunandan Adhikary, Ipsita Koley, Sumana Ghosh, Saurav Ghosh, Soumyajit Dey, \"Revisiting Dynamic Scheduling of Control Tasks : A Performance-aware Fine-grained Approach\", EMSOFT 2024",
+    "type": "Conference",
+    "year": "2024",
+    "links": []
+  },
+  {
+    "citation": "Suraj Singh, Ashiqur Rahaman Molla, Arijit Mondal, Soumyajit Dey, \"Co-designing Perception-based Autonomous Systems on CPU-GPU platforms\", CODES+ISSS 2024",
+    "type": "Conference",
+    "year": "2024",
+    "links": []
+  },
+  {
+    "citation": "Anjana B, Sunandan Adhikary, Ipsita Koley, Ashish R Hota and Soumyajit Dey, \"Adaptive Protection of Power Grids against Stealthy Load Alterations\", ICCPS 2024",
+    "type": "Conference",
+    "year": "2024",
+    "links": []
+  },
+  {
+    "citation": "Sumanta Dey, Briti Gangopadhyay, Pallab Dasgupta, Soumyajit Dey, \"MAGNets: Micro-Architectured Group Neural Networks\", AAMAS 2024",
+    "type": "Conference",
+    "year": "2024",
+    "links": []
+  },
+  {
+    "citation": "Sumanta Dey, Praveen Verma, Dr. Pallab Dasgupta, Soumyajit Dey,\"An Adaptive Interpretable Safe-RL Approach for Addressing Smart Grid Supply-side Uncertainties\", (EXTRAAMAS 2024) at AAMAS 2024",
+    "type": "Conference",
+    "year": "2024",
+    "links": []
+  },
+  {
+    "citation": "Ipsita Koley, Sunandan Adhikary, Soumyajit Dey, \"Thinking beyond bus-off: Targeted Control Falsification in CAN\", ICCPS 2024",
+    "type": "Conference",
+    "year": "2024",
+    "links": []
+  },
+  {
+    "citation": "Soumyadyuti Ghosh, Manaar Alam, Soumyajit Dey, Debdeep Mukhopadhyay, \"\"Hello? Is there anybody in there?\" Leakage Assessment of Differential Privacy Mechanisms in Smart Metering Infrastructure\", ACNS 2024, pp. 163-189.",
+    "type": "Conference",
+    "year": "2024",
+    "links": []
+  },
+  {
+    "citation": "Somnath Hazra, Pallab Dasgupta, Soumyajit Dey, \"Addressing Permutation Challenges in Multi-Agent Reinforcement Learning\", AAMAS 2024 (extended abstract)",
+    "type": "Conference",
+    "year": "2024",
+    "links": []
+  },
+  {
+    "citation": "Sumanta Dey, Pallab Dasgupta, Soumyajit Dey, \"P2BPO: Permeable Penalty Barrier-based Policy Optimization for Safe RL\", AAAI 2024",
+    "type": "Conference",
+    "year": "2024",
+    "links": []
+  },
+  {
+    "citation": "Suraj Singh, Somnath Hazra, Sumanta Dey, Soumyajit Dey, \"Certifying Learning-Enabled Autonomous Cyber Physical Systems - A Deployment Perspective\", VLSI 2024",
+    "type": "Conference",
+    "year": "2024",
+    "links": []
+  },
+  {
+    "citation": "Danny Pereira, Sumana Ghosh and Soumyajit Dey,\"DRL-based Multi-Stream Scheduling of Inference Pipelines on Edge Devices\", VLSI 2024",
+    "type": "Conference",
+    "year": "2024",
+    "links": []
+  },
+  {
+    "citation": "Suman Maity, Anjana B., Sunandan Adhikary, Ipsita Koley, Soumyajit Dey, \"Targeted Attack Synthesis for Smart Grid Vulnerability Analysis\", CCS 2023, pp. 2576-2590.",
+    "type": "Conference",
+    "year": "2023",
+    "links": []
+  },
+  {
+    "citation": "Briti Gangopadhyay, Pallab Dasgupta and Soumyajit Dey, \"PruVer: Verification assisted Pruning for Deep Reinforcement Learning\", PRICAI 2023, pp. 137-149.",
+    "type": "Conference",
+    "year": "2023",
+    "links": []
+  },
+  {
+    "citation": "Gulabi Mandal, Anik Roy, Ayantika Chatterjee and Soumyajit Dey, \"Work-in-Progress: Age of Information-Aware CACC for Vehicle Platooning\", EWSN 2023",
+    "type": "Conference",
+    "year": "2023",
+    "links": []
+  },
+  {
+    "citation": "Ipsita Koley, Sunandan Adhikary, Arkaprava Sain, and Soumyajit Dey \"Design and Deployment of Resilient Control Execution Patterns: A Prediction, Mitigation Approach\", ICCPS 2023, pp. 166-176.",
+    "type": "Conference",
+    "year": "2023",
+    "links": []
+  },
+  {
+    "citation": "Briti Gangopadhyay, Pallab Dasgupta and Soumyajit Dey, \"Counter-Example Guided Policy Refinement in Multi-agent Reinforcement Learning\", AAMAS 2023, pp. 1606–1614.",
+    "type": "Conference",
+    "year": "2023",
+    "links": []
+  },
+  {
+    "citation": "Arkaprava Sain, Suraj Singh, Sunandan Adhikary, Ipsita Koley and Soumyajit Dey, \"Work-in-Progress: Securing Safety-Critical Control Tasks with Attack-aware Multi-Rate Scheduling\", RTAS 2023, pp. 345-348.",
+    "type": "Conference",
+    "year": "2023",
+    "links": []
+  },
+  {
+    "citation": "Akash Bhattacharya, Sunandan Adhikary, Ipsita Koley, Anirban Majumder, Soumyajit Dey,\"Adaptive CUSUM-Based Residue Analysis for Stealthy Attack Detection in Cyber-Physical Systems\", ICCPS 2023, pp. 270-271.",
+    "type": "Conference",
+    "year": "2023",
+    "links": []
+  },
+  {
+    "citation": "Anik Roy, Sunandan Adhikary, Ipsita Koley, Soumyajit Dey,\"Optimizing RSU Placements for Securing Vehicle Platoon Against False Data Injection Attacks\", ICCPS 2023, pp. 251-252.",
+    "type": "Conference",
+    "year": "2023",
+    "links": []
+  },
+  {
+    "citation": "Sumanta Dey, Sharat Bhat, Pallb Dasgupta and Soumyajit Dey, \"Imperative Action Masking for Safe Exploration in Reinforcement Learning\", 5th International Workshop on EXplainable and TRAnsparent AI and Multi-Agent Systems (EXTRAAMAS 2023) at AAMAS 2023, pp. 130-142.",
+    "type": "Conference",
+    "year": "2023",
+    "links": []
+  },
+  {
+    "citation": "Sumanta Dey, Pallab Dasgupta and Soumyajit Dey, \"Safe Reinforcement Learning through Phasic Safety-Oriented Policy Optimization\", SafeAI 2023 (at AAAI).",
+    "type": "Conference",
+    "year": "2023",
+    "links": []
+  },
+  {
+    "citation": "Briti Gangopadhyay, Pallab Dasgupta and Soumyajit Dey, \"Safety-Aware Neural Pruning For Deep Reinforcement Learning\", AAAI 2023 Student Abstract and Poster (oral presentation contest finalist), pp. 16212-16213.",
+    "type": "Conference",
+    "year": "2023",
+    "links": []
+  },
+  {
+    "citation": "Soumyadyuti Ghosh, Soumyajit Dey and Debdeep Mukhopadhyay, \"SMarT: A SMT based Privacy Preserving Smart Meter Streaming Methodology\", SPACE 2022, pp. 267-286.",
+    "type": "Conference",
+    "year": "2022",
+    "links": []
+  },
+  {
+    "citation": "Sunandan Adhikary, Ipsita Koley, Srijeeta Maity, Soumyajit Dey, \"Work-in-Progress: Control Skipping Sequence Synthesis to Counter Schedule-based Attacks\", RTSS 2022 Brief presentations, pp. 491-494.",
+    "type": "Conference",
+    "year": "2022",
+    "links": []
+  },
+  {
+    "citation": "Srijeeta Maity, Rudrajyoti Roy, Anirban Majumder, Soumyajit Dey, Ashish Hota, \"Future aware Dynamic Thermal Management in CPU-GPU Embedded Platforms\", RTSS 2022, pp. 396-408.",
+    "type": "Conference",
+    "year": "2022",
+    "links": []
+  },
+  {
+    "citation": "Ipsita Koley, Sunandan Adhikary and Soumyajit Dey,\"A Framework for Evaluating Connected Vehicle Security against False Data Injection Attacks\", Euromicro DSD 2022, pp. 913-920.",
+    "type": "Conference",
+    "year": "2022",
+    "links": []
+  },
+  {
+    "citation": "Soumyadyuti Ghosh, Urbi Chatterjee, Rumia Masburah, Soumyajit Dey and Debdeep Mukhopadhyay, \"Is the Whole lesser than its Parts? Breaking an Aggregation based Privacy aware Metering Algorithm\", Euromicro DSD 2022, pp. 921-929.",
+    "type": "Conference",
+    "year": "2022",
+    "links": []
+  },
+  {
+    "citation": "Srijeeta Maity, Anirban Ghose, Soumyajit Dey, Sangyoung Park and Samarjit Chakraborty, “WIP: Cooling by Core-idling: Thermal-aware Thread Scheduling for Mobile Multicore Processors”, RTSS 2021 Brief presentations",
+    "type": "Conference",
+    "year": "2021",
+    "links": []
+  },
+  {
+    "citation": "Ipsita Kolay, Sunandan Adhikary, Soumyajit Dey, “Catch Me If You Learn: Real-Time Attack Detection and Mitigation in Learning Enabled CPS”, RTSS 2021, pp. 136-148.",
+    "type": "Conference",
+    "year": "2021",
+    "links": []
+  },
+  {
+    "citation": "Srijeeta Maity, Anirban Ghose, Soumyajit Dey and Swarnendu Biswa, \"Thermal Aware Adaptive Platform Management for Heterogeneous Embedded Systems\", EMSOFT 2021, pp. 97:1-97:28.",
+    "type": "Conference",
+    "year": "2021",
+    "links": []
+  },
+  {
+    "citation": "Rumia Masburah, Rajib Jana, Sayan Sinha, Soumyajit Dey and Qi Zhu, \"Co-designing Intelligent Control of Building HVACs and Microgrids\", Euromicro DSD 2021, pp. 457-464.",
+    "type": "Conference",
+    "year": "2021",
+    "links": []
+  },
+  {
+    "citation": "Soumyadyuti Ghosh, Urbi Chatterjee, Durba Chatterjee, Rumia Masburah, Debdeep Mukhopadhyay, and Soumyajit Dey, \"Demand Manipulation Attack Resilient Privacy Aware Smart Grid using PUFs and Blockchain\", CIMSS workshop in ACNS 2021, pp. 252-275.",
+    "type": "Conference",
+    "year": "2021",
+    "links": []
+  },
+  {
+    "citation": "Sumana Ghosh, Arnab Mondal, Debayan Roy, Philipp H. Kindt, Soumyajit Dey and Samarjit Chakraborty, \"Proactive Feedback for Networked CPS\", The 36th ACM/SIGAPP Symposium on Applied Computing (SAC 2021) Cyber-Physical Systems Track, pp. 164-173.",
+    "type": "Conference",
+    "year": "2021",
+    "links": []
+  },
+  {
+    "citation": "Rumia Masburah, Rajib Lochan Jana, Ainuddin Khan, Shichao Xu, Shuyue Lan, Soumyajit Dey and Qi Zhu, \"Adaptive-Learning Based Building Load Prediction for Microgrid Economic Dispatch\", DATE 2021, pp. 72-75.",
+    "type": "Conference",
+    "year": "2021",
+    "links": []
+  },
+  {
+    "citation": "Anirban Ghose, Srijeeta Maity, Arijit Kar, Soumyajit Dey, \"Orchestration of Perception Systems for Reliable Performance in Heterogeneous Platforms\", DATE 2021, pp. 1757-1762.",
+    "type": "Conference",
+    "year": "2021",
+    "links": []
+  },
+  {
+    "citation": "Sunandan Adhikary, Ipsita Koley, Saurav Kr. Ghosh, Sumana Ghosh, Soumyajit Dey and Debdeep Mukhopadhyay, \"Skip to Secure: Securing Cyber-physical Control Loops with Intentionally Skipped Executions\", CCS pre-conference Joint Workshop on CPS&IoT Security and Privacy (CPSIOTSEC) 2020, pp. 81-86.",
+    "type": "Conference",
+    "year": "2020",
+    "links": []
+  },
+  {
+    "citation": "Philipp Kremer, Ipsita Koley, Soumyajit Dey, Sangyoung Park, \"State Estimation for Attack Detection in Vehicle Platoon using VANET and Controller Model\", 23-rd International Conference on Intelligent Transportation (ITSC) 2020, pp. 1-8.",
+    "type": "Conference",
+    "year": "2020",
+    "links": []
+  },
+  {
+    "citation": "Ipsita Koley, Saurav Kumar Ghosh, Soumyajit Dey, Debdeep Mukhopadhyay, Amogh Kashyap K N, Sachin Kumar Singh, Lavanya Lokesh, Jithin Nalu Purakkal, Nishant Sinha, \"Formal Synthesis of Monitoring and Detection Systems for Secure CPS Implementations\", DATE 2020, pp. 314-317.",
+    "type": "Conference",
+    "year": "2020",
+    "links": []
+  },
+  {
+    "citation": "Johann Knechtel, Elif Bilge Kavun, Francesco Regazzoni, Annelie Heuser, Anupam Chattopadhyay, Debdeep Mukhopadhyay, Soumyajit Dey, Yunsi Fei, Yaacov Belenky, Itamar Levi, Tim Güneysu, Patrick Schaumont, Ilia Polian, \"Toward Secure Composition of Integrated Circuits and Electronic Systems: On the Role of EDA\", DATE 2020, pp. 508-513.",
+    "type": "Conference",
+    "year": "2020",
+    "links": []
+  },
+  {
+    "citation": "Srijeeta Maity, Anirban Ghose, Soumyajit Dey and Swarnendu Biswas,\"Thermal Load aware Adaptive Scheduling for Heterogeneous Platforms\", VLSI 2020, pp. 125-130.",
+    "type": "Conference",
+    "year": "2020",
+    "links": []
+  },
+  {
+    "citation": "Hengyi Liang, Zhilu Wang, Debayan Roy, Soumyajit Dey, Samarjit Chakraborty and Qi Zhu, \"Security-driven Codesign with Weakly-hard Constraints for Real-time Embedded Systems\", ICCD 2019, pp. 217-226.",
+    "type": "Conference",
+    "year": "2019",
+    "links": []
+  },
+  {
+    "citation": "Sumana Ghosh, Dey Soumyajit and Pallab Dasgupta,\"Synthesizing Performance-aware (m,k)-firm Control Execution Patterns under Dropped Samples\", VLSI Design 2019 - honourable mention, pp. 1-6.",
+    "type": "Conference",
+    "year": "2019",
+    "links": []
+  },
+  {
+    "citation": "Saurav Kumar Ghosh, Soumyajit Dey, Dip Goswami, Daniel Müller-Gritschneder and Samarjit Chakraborty, \"Design and Validation of Fault-tolerant Embedded Controllers\", DATE 2018, pp. 1283-1288.",
+    "type": "Conference",
+    "year": "2018",
+    "links": []
+  },
+  {
+    "citation": "Saurav Kumar Ghosh, Abhimanyu Nanda, Soumyajit Dey, \"Reliability-Aware Real Time Scheduling Strategies for Heterogeneous Embedded Systems\", RAMS (Reliability and Maintainability Symposium) 2018, pp. 1-7.",
+    "type": "Conference",
+    "year": "2018",
+    "links": []
+  },
+  {
+    "citation": "Sumana Ghosh, Souradeep Dutta, Soumyajit Dey and Pallab Dasgupta, \"A Structured Methodology for Pattern based Adaptive Scheduling in Embedded Control\", EMSOFT 2017, pp. 189:1-189:22.",
+    "type": "Conference",
+    "year": "2017",
+    "links": []
+  },
+  {
+    "citation": "Saurav Kumar Ghosh, Debasmita Lohar, Dibyendu Das, Soumyajit Dey, \"Work-in-Progress: Verifying Stability Guarantees of Control Software Implementations in the Presence of Sensor Level Faults\", EMSOFT 2017, pp. 2:1-2:2.",
+    "type": "Conference",
+    "year": "2017",
+    "links": []
+  },
+  {
+    "citation": "Saurav Kumar Ghosh and Soumyajit Dey, \"SERD: A Simulation Framework for Estimation of System Level Reliability Degradation\", DATE 2017, pp. 524-529.",
+    "type": "Conference",
+    "year": "2017",
+    "links": []
+  },
+  {
+    "citation": "Debasmita Lohar, Anudeep Dunaboyina, Dibyendu Das, and Soumyajit Dey, \"Failure Estimation of Behavioral Specifications\", SETTA 2016, pp. 315-322.",
+    "type": "Conference",
+    "year": "2016",
+    "links": []
+  },
+  {
+    "citation": "Majid Zamani, Soumyajit Dey, Sajid Mohamed, Pallab Dasgupta and Manuel Mazo Jr., \"Scheduling of Controllers' Update-rates for Residual Bandwidth Utilization\", FORMATS 2016, pp. 85-101.",
+    "type": "Conference",
+    "year": "2016",
+    "links": []
+  },
+  {
+    "citation": "Saurav Kumar Ghosh, Akash Mondal, Souradeep Dutta, Aritra Hazra and Soumyajit Dey, \"Synthesis of Scheduler Automata Guaranteeing Stability and Reliability of Embedded Control Systems\", VDAT 2016, pp. 1-6.",
+    "type": "Conference",
+    "year": "2016",
+    "links": []
+  },
+  {
+    "citation": "Rajib Lochan Jana, Shashank Kuchibhotla, Soumyajit Dey, Pallab Dasgupta, \"Planning Based Guided Reconstruction of Corner Cases in Architectural Validation\", VDAT 2016, pp. 1-6.",
+    "type": "Conference",
+    "year": "2016",
+    "links": []
+  },
+  {
+    "citation": "Anirban Ghose, Soumyajit Dey, Pabitra Mitra and Mainak Chaudhuri, \"Divergence Aware Automated Partitioning of OpenCL Workloads\", India Software Engineering Conference (ISEC) - 2016 , pp. 131-135.",
+    "type": "Conference",
+    "year": "2016",
+    "links": []
+  },
+  {
+    "citation": "M. Becker, S. Mohamed, K. Albers, P.P. Chakrabarti, S. Chakraborty, P. Dasgupta, S. Dey, R. Metta, \"Timing Analysis of Safety-Critical Automotive Software: The AUTOSAFE Tool Flow\" Asia-Pacific Software Engineering Conference (APSEC) - 2015 , pp. 385-392.",
+    "type": "Conference",
+    "year": "2015",
+    "links": []
+  },
+  {
+    "citation": "Debasmita Lohar, Soumyajit Dey \"Integrating Formal Methods with Testing for Reliability Estimation of Component Based Systems\", International Symposium on Software Reliability Engineering (ISSRE) - 2015 , pp. 33-36.",
+    "type": "Conference",
+    "year": "2015",
+    "links": []
+  },
+  {
+    "citation": "Rajorshee Raha, Soumyajit Dey, Pallab Dasgupta, \"Adaptive Sharing of Sampling Rates among Software Based Controllers\", IEEE Multi - Conference on System and Control (MSC) - 2015 , pp. 688-694.",
+    "type": "Conference",
+    "year": "2015",
+    "links": []
+  },
+  {
+    "citation": "Saurav Kumar Ghosh, Aritra Hazra and Soumyajit Dey \"RELSPEC: A Framework for Early Reliability Refinement of Embedded Applications\", IEEE International Conference on VLSI Design 2015 , pp. 41-46.",
+    "type": "Conference",
+    "year": "2015",
+    "links": []
+  },
+  {
+    "citation": "Rajorshee Raha, Aritra Hazra, Akash Mondal, Soumyajit Dey, Partha Pratim Chakrabarti and Pallab Dasgupta \"Synthesis of Sampling Modes for Adaptive Control\", IEEE International Conference on Control System, Computing and Engineering 2014 , pp. 294-299.",
+    "type": "Conference",
+    "year": "2014",
+    "links": []
+  },
+  {
+    "citation": "Rajorshee Raha, Soumyajit Dey, Pratha Pratim Chakrabarti, Pallab Dasgupta, \"Multi-mode Sampling Period Selection for Embedded Real-Time Control\" - [POSTER] in Work-in-progress track of 51st Design Automation Conference (DAC) - 2014",
+    "type": "Conference",
+    "year": "2014",
+    "links": []
+  },
+  {
+    "citation": "Plaban K. Bhowmick, Soumyajit Dey , Abinash Samantaray, Debnath Mukherjee, Prateep Misra \"A temporal constraint based planning approach for city tour and travel plan generation\", IHCI 2012 , pp. 1-6.",
+    "type": "Conference",
+    "year": "2012",
+    "links": []
+  },
+  {
+    "citation": "Ratnajit Mukherjee, Soumyajit Dey , Sumit Das, Anupam Basu \"An Iconic and keyboard based Communication Tool for People with Multiple Disabilities\", IEEE TechSym'10 , pp. 282-288.",
+    "type": "Conference",
+    "year": "",
+    "links": []
+  },
+  {
+    "citation": "Soumyajit Dey , Ratnajit Mukherjee, Anupam Basu \"Embedded Sanyog: a Portable Communication Tool for People with Multiple Disabilities\", EISE 2009 .",
+    "type": "Conference",
+    "year": "2009",
+    "links": []
+  },
+  {
+    "citation": "Soumyajit Dey , Monu Kedia, Anupam Basu \"An Approach to Software Performance Evaluation on Customized Embedded Processors\", International Conference on VLSI Design 2008 , pp. 111-117. Highlighted in EETimes",
+    "type": "Conference",
+    "year": "2008",
+    "links": [
+      {
+        "label": "Highlighted in EETimes",
+        "url": "http://www.eetimes.com/news/latest/showArticle.jhtml?articleID=206904443"
+      }
+    ]
+  },
+  {
+    "citation": "Soumyajit Dey , Monu Kedia, Anupam Basu, \"Architectural Optimizations for Text to Speech Synthesis in Embedded Systems\", ASPDAC 2007 , pp. 298-303.",
+    "type": "Conference",
+    "year": "2007",
+    "links": []
+  },
+  {
+    "citation": "Soumyajit Dey , Monu Kedia, Niket Agarwal, Anupam Basu \"Embedded Support Vector Machine: Architectural Enhancements and Evaluation\", International Conference on VLSI Design 2007 , pp. 685-690.",
+    "type": "Conference",
+    "year": "2007",
+    "links": []
+  },
+  {
+    "citation": "Soumyajit Dey , Susmit Biswas, Arijit Mukhopadhyay Anupam Basu \"An Approach to Architectural Enhancement for Embedded Speech Applications\", International Conference on VLSI Design 2006 , pp. 371-376.",
+    "type": "Conference",
+    "year": "2006",
+    "links": []
+  },
+  {
+    "citation": "Arijit Mukhopadhyay, Soumyajit Dey , Pawan Saraswat, Susmit Biswas, Vijay Srinivas Nori, Samit Bhattacharya, Anupam Basu \"Sanyog: An Iconic Communication Aid for Children Suffering from Cerebral Palsy and Motor Neuron Disorders\", International Conference on VLSI Design 2006 - Student Design Contest, Winner of best Design award",
+    "type": "Conference",
+    "year": "2006",
+    "links": []
+  },
+  {
+    "citation": "Soumyajit Dey , Kinjal Nandy, Amit Konar \"Macro-cell placement and Routing in VLSI using Genetic Algorithms\", CODIS 2004",
+    "type": "Conference",
+    "year": "2004",
+    "links": []
+  },
+  {
+    "citation": "\"Embedded Architectures for Speech and Machine Learning - A Design Space Exploration Approach\" by Soumyajit Dey and Anupam Basu, LAMBERT Academic Publishing (2010), ISBN-10: 3838397304.",
+    "type": "Monograph",
+    "year": "2010",
+    "links": []
+  }
+]

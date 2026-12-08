@@ -1,0 +1,388 @@
+.people-hero{padding:55px 0}.people-tools{display:flex;flex-wrap:wrap;gap:18px;padding:20px;background:var(--surface);border:1px solid var(--line);border-radius:14px}.people-tools label{display:grid;gap:6px;font-weight:700;flex:1;min-width:220px}.people-tools input,.people-tools select{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px;width:100%}.people-group{margin:40px 0}.people-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px}.person{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden}.portrait{width:100%;height:220px;object-fit:contain;background:var(--band);display:block}.person-body{padding:20px}.person-body h3{font-size:19px}.person-body p{color:var(--muted);overflow-wrap:anywhere}.profile-links{font-size:14px;font-weight:700}.people-group:first-of-type .person{max-width:100%}.person[hidden],.people-group[hidden]{display:none}.collaborator{border-left:3px solid var(--accent)}
+
+/* Phase 16.5: compact, consistently framed portraits. */
+.people-group .person { min-width: 0; }
+.people-group .portrait {
+  width: min(180px, calc(100% - 32px));
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center 30%;
+  margin: 16px auto 0;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: transparent;
+}
+.people-group[data-group="0"] .person:not([hidden]) {
+  display: grid;
+  grid-template-columns: minmax(0, 220px) minmax(0, 1fr);
+  align-items: center;
+  gap: 24px;
+  padding: 24px;
+}
+.people-group[data-group="0"] .portrait {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  margin: 0;
+}
+.people-group[data-group="0"] .person-body { padding: 0; min-width: 0; }
+@media (max-width: 600px) {
+  .people-group[data-group="0"] .person:not([hidden]) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+    padding: 18px;
+  }
+  .people-group[data-group="0"] .portrait { width: min(200px, 100%); margin: 0 auto; }
+}
+
+/* FINAL PEOPLE PAGE PORTRAIT FIX */
+
+.people-group .person {
+    min-width: 0;
+}
+
+/* Scholar photographs */
+.people-group .person > img.portrait {
+    display: block;
+    width: min(190px, calc(100% - 32px)) !important;
+    height: auto !important;
+    aspect-ratio: 1 / 1;
+    object-fit: cover !important;
+    object-position: center 30%;
+    background: transparent !important;
+    margin: 18px auto 0 !important;
+    border: 3px solid var(--line);
+    border-radius: 10px;
+}
+
+/* Faculty profile */
+.people-group[data-group="0"] .person:not([hidden]) {
+    display: grid !important;
+    grid-template-columns: 220px minmax(0, 1fr);
+    align-items: center;
+    gap: 28px;
+    padding: 28px;
+}
+
+.people-group[data-group="0"] .person > img.portrait {
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 4 / 5;
+    margin: 0 !important;
+}
+
+.people-group[data-group="0"] .person-body {
+    padding: 0;
+    min-width: 0;
+}
+
+/* Prevent hidden profiles from reappearing */
+.people-group .person[hidden],
+.people-group .portrait[hidden] {
+    display: none !important;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+    .people-group[data-group="0"] .person:not([hidden]) {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .people-group[data-group="0"] .person > img.portrait {
+        width: min(200px, 100%) !important;
+        margin: 0 auto !important;
+    }
+}
+
+
+/* Consistent non-faculty profile card dimensions */
+
+.people-group:not([data-group="0"]) .person {
+    width: 100%;
+    max-width: 280px;
+    box-sizing: border-box;
+    justify-self: start;
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+    .people-group:not([data-group="0"]) .person {
+        max-width: 280px;
+    }
+}
+
+/* Tablet */
+@media (min-width: 601px) and (max-width: 1023px) {
+    .people-group:not([data-group="0"]) .person {
+        max-width: 320px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .people-group:not([data-group="0"]) .person {
+        max-width: 100%;
+    }
+}
+
+
+/* HiPRC person social icons */
+.person-name-row{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.person-name-row h3{flex:1 1 110px;min-width:0;margin:0;overflow-wrap:anywhere}
+.person-social-icons{display:flex;align-items:center;justify-content:flex-end;gap:5px;flex-wrap:wrap;margin-left:auto}
+.person-social-icons a{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:6px;text-decoration:none;flex-shrink:0}
+.person-social-icons svg{display:block;width:23px;height:23px}
+.person-social-icons a:hover{background:var(--band)}
+.person-social-icons a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* Keep profile names on a single line */
+
+.person-name-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.person-name-row h3 {
+    white-space: nowrap;
+    overflow-wrap: normal;
+    word-break: normal;
+    flex: 1 0 auto;
+    margin: 0;
+}
+
+.person-social-icons {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 4px;
+    flex-shrink: 0;
+    margin-left: auto;
+}
+
+.person-social-icons a {
+    width: 24px;
+    height: 26px;
+}
+
+.person-social-icons svg {
+    width: 20px;
+    height: 20px;
+}
+
+/* Prevent overflow on narrow mobile screens */
+@media (max-width: 480px) {
+    .person-name-row h3 {
+        font-size: clamp(14px, 4vw, 18px);
+    }
+}
+/* HiPRC - Single-line profile name and icons */
+
+.person-name-row {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    flex-wrap: nowrap !important;
+    gap: 5px !important;
+    width: 100%;
+    container-type: inline-size;
+}
+
+.person-name-row h3 {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    white-space: nowrap !important;
+    word-break: normal !important;
+    overflow-wrap: normal !important;
+    margin: 0 !important;
+    font-size: clamp(12px, 5cqi, 18px) !important;
+}
+
+.person-social-icons {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    flex-wrap: nowrap !important;
+    flex-shrink: 0 !important;
+    gap: 4px !important;
+    margin: 0 !important;
+}
+
+.person-social-icons a {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 20px !important;
+    height: 24px !important;
+    flex-shrink: 0 !important;
+    padding: 0 !important;
+}
+
+.person-social-icons svg {
+    display: block !important;
+    width: 18px !important;
+    height: 18px !important;
+}
+
+/* HiPRC - Readable profile names and aligned icons */
+
+.person-name-row {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    flex-wrap: nowrap !important;
+    gap: 8px !important;
+    width: 100%;
+    container-type: normal !important;
+}
+
+/* Restore standard readable name size */
+.person-name-row h3 {
+    font-size: 18px !important;
+    font-weight: 600 !important;
+    line-height: 1.4 !important;
+    white-space: nowrap !important;
+    flex: 1 0 auto !important;
+    margin: 0 !important;
+}
+
+/* Compact profile icons */
+.person-social-icons {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    flex-wrap: nowrap !important;
+    flex-shrink: 0 !important;
+    gap: 4px !important;
+    margin-left: auto !important;
+}
+
+.person-social-icons a {
+    width: 20px !important;
+    height: 24px !important;
+}
+
+.person-social-icons svg {
+    width: 18px !important;
+    height: 18px !important;
+}
+
+/* Provide sufficient space for names and icons */
+.people-group:not([data-group="0"]) .person {
+    min-width: 0;
+}
+
+.people-group:not([data-group="0"]) .person-name-row {
+    flex-wrap: wrap !important;
+}
+
+/* Prime Minister's Research Fellow - single line */
+.pmrf-title {
+    white-space: nowrap;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-top: 6px;
+}
+/* PMRF designation - enforce single line */
+
+.person .person-body p.pmrf-title,
+.person .person-body p.pmrf-title strong {
+    white-space: nowrap !important;
+    font-size: 14px !important;
+    font-weight: 700 !important;
+    overflow-wrap: normal !important;
+    word-break: normal !important;
+    letter-spacing: -0.3px !important;
+    line-height: 1.5 !important;
+}
+
+/* =========================================
+   HiPRC - Compact and Uniform Profile Cards
+   ========================================= */
+
+/* Increase usable space inside cards */
+.people-group:not([data-group="0"]) .person-body {
+    padding-left: 14px !important;
+    padding-right: 14px !important;
+}
+
+/* Align names and profile icons */
+.person-name-row {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    flex-wrap: nowrap !important;
+    gap: 4px !important;
+}
+
+/* Maintain readable name size */
+.person-name-row h3 {
+    font-size: 18px !important;
+    font-weight: 600 !important;
+    white-space: nowrap !important;
+    flex: 0 0 auto !important;
+    margin: 0 !important;
+}
+
+/* Compact profile icons */
+.person-social-icons {
+    display: flex !important;
+    align-items: center !important;
+    flex-wrap: nowrap !important;
+    gap: 3px !important;
+    margin: 0 0 0 auto !important;
+    flex-shrink: 0 !important;
+}
+
+.person-social-icons a {
+    width: 17px !important;
+    height: 22px !important;
+    padding: 0 !important;
+}
+
+.person-social-icons svg {
+    width: 16px !important;
+    height: 16px !important;
+}
+
+/* Consistent spacing below names */
+.people-group:not([data-group="0"]) .person-body p {
+    margin-top: 10px !important;
+    margin-bottom: 6px !important;
+    line-height: 1.5 !important;
+}
+
+/* Avoid excessive empty space */
+.people-group:not([data-group="0"]) .person-body {
+    padding-bottom: 18px !important;
+}
+
+/* Allow wrapping only when necessary on mobile */
+@media (max-width: 600px) {
+    .person-name-row {
+        flex-wrap: wrap !important;
+    }
+}
+/* Danny Jeron Pereira - Profile alignment */
+
+.person-name-row.danny-name-row {
+    flex-wrap: nowrap !important;
+    gap: 3px !important;
+}
+
+.danny-name-row h3 {
+    font-size: 17px !important;
+    letter-spacing: -0.4px !important;
+    white-space: nowrap !important;
+    flex: 0 0 auto !important;
+}
+
+.danny-name-row .person-social-icons {
+    flex-shrink: 0 !important;
+    margin-left: auto !important;
+}

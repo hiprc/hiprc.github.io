@@ -1,0 +1,18 @@
+/* HiPRC content protection */
+
+img,
+video,
+canvas {
+    -webkit-user-drag: none;
+    -webkit-touch-callout: none;
+}
+
+img {
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+.protected-content {
+    -webkit-user-select: none;
+    user-select: none;
+}

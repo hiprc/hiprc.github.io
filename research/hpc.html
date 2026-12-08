@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <title>High Performance Runtime Systems | HiPRC</title>
+    <link href="../assets/css/style.css?v=20261201-tools" rel="stylesheet" />
+    <link href="../assets/css/research.css" rel="stylesheet" />
+    <script defer="" src="../assets/js/main.js"></script>
+
+    <!-- HiPRC Global Favicon -->
+    <link rel="icon" href="../images/logo/small-hiprc-logo.png?v=20261128">
+    <link rel="shortcut icon" href="../images/logo/small-hiprc-logo.png?v=20261128">
+
+    <link rel="stylesheet" href="../assets/css/research-topics.css?v=2">
+    <script src="../assets/js/research-topics.js?v=2" defer></script>
+    <link rel="stylesheet" href="../assets/css/content-protection.css?v=1">
+    <script src="../assets/js/content-protection.js?v=1" defer></script>
+    <script src="../assets/js/research-topic-layout.js?v=2" defer></script>
+</head>
+
+<body><a class="skip" href="#main">Skip to content</a>
+    <header class="header">
+        <div class="wrap nav"><a class="brand" href="../index.html"><img src="../images/logo/hiprc-logo2.png"
+                    alt="HiPRC Lab"><span>HiPRC <small>IIT Kharagpur</small></span></a><button id="menu"
+                aria-expanded="false" aria-controls="links">Menu</button>
+            <nav id="links" aria-label="Main navigation"><a href="../index.html">Home</a><a
+                    href="../people.html">People</a><a href="../research.html" aria-current="page">Research</a><a
+                    href="../publications.html">Publications</a><a href="../projects.html">Projects</a><a
+                    href="../HiPR_Research_Tools.html">Tools</a><a href="../demos.html">Demos</a><a
+                    href="../conferences.html">Talks / Posters</a><a href="../contact.html">Contact</a></nav><button
+                id="theme" aria-label="Toggle dark mode" aria-pressed="false">◐</button>
+        </div>
+    </header>
+    <main id="main">
+        <section class="hero cps-hero">
+            <div class="wrap">
+                <p class="eyebrow">HiPRC / Research</p>
+                <h1>High Performance Runtime Systems</h1>
+            </div>
+        </section>
+        <div class="wrap section cps-content">
+            <nav aria-label="Breadcrumb" class="cps-crumb"><a href="../index.html">Home</a> / <a
+                    href="../research.html">Research</a> / <a href="hpc.html">HPC</a></nav>
+            <div class="cps-visuals">
+                <article class="cps-panel">
+                    <h3>GPGPUs and Optimization Techniques</h3>
+                    <p>Exploring optimizations such as kernel fusion, coarsening, tiling etc. for HPC applications like
+                        object detection, speech recognition, DNN training etc.</p><a href="#optimization">Explore
+                        research →</a>
+                </article>
+                <article class="cps-panel">
+                    <h3>Scheduling in Heterogeneous Systems</h3>
+                    <p>Scheduling mechanisms for heterogeneous large scale clusters and embedded GPGPU platforms
+                        comprising multiple devices such OCPUs, iGPUs,Exploring optimizations FPGAs etc.</p><a
+                        href="#scheduling">Explore research →</a>
+                </article>
+                <article class="cps-panel">
+                    <h3>GPGPU Resources</h3>
+                    <p>A repository of online learning articles, books, libraries pertaining to CUDA/OpenCL and the
+                        latest HPC news facilitating individuals to explore a career in GPGPU Programming and Research
+                    </p><a href="hpc-resources.html">Explore research →</a>
+                </article>
+            </div>
+            <section class="cps-panel" id="optimization">
+                <h2>Accelerating deep learning</h2>
+                <div class="cps-topic">
+                    <div id="proj3-description">
+                        <p>
+                            The landscape of deep learning has witnessed a paradigm shift in recent years with the
+                            advent of compiler tool chains with dedicated graphical IRs, custom made accelerators tuned
+                            for tensor computation and algorithmic optimizations for both training and inference
+                            workloads on both heterogeneous compute clusters and embedded platforms. In this context, we
+                            are also exploring optimizations for deriving novel scheduling solutions for mapping deep
+                            learning workloads on heterogeneous architectures. For significantly large training
+                            workloads, the primary bottleneck is the on-chip memory of accelerators. In this regard we
+                            are investigating scheduling techniques of asynchronously prefetching and offloading memory
+                            in parallel with the computation for accelerating the training process. For inference
+                            pipelines, the primary objective would be to ensure that thermal degradation of the platform
+                            does not occur. In this regard, we are investigating novel GPGPU optimizations such as
+                            kernel fusion and coarsening for mapping the pipeline efficiently on an embedded platform.
+                            For both styles of optimizations, predictive modelling and control theoretic solutions are
+                            being envisaged for facilitating dynamic and adaptive mapping of computation kernels
+                            pertaining to deep learning workloads.
+
+
+                        </p>
+                        <div>
+                            <img alt="DL optimization" loading="lazy" src="../hpc/images/DL.png" />
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="cps-panel" id="scheduling">
+                <h2>DAG scheduling in CPU-GPU clusters</h2>
+                <div class="cps-topic">
+                    <div id="proj2-description">
+                        <p>
+                            Recent efforts towards application scheduling on heterogeneous multiprocessor architectures
+                            typically consider applications to be represented as directed acyclic graphs (DAGs). Each
+                            application DAG is annotated at the task level with relevant execution time information that
+                            is leveraged by scheduling algorithms (List or Clustering based) to ascertain near optimal
+                            schedules at runtime. However, given an online setting, where applications are submitted by
+                            multiple users and the types of applications are not restrictive, the chances of knowing
+                            execution time information for every program is highly unlikely. In this context, we propose
+                            a class of intelligent algorithms for heterogeneous CPU-GPU platforms that leverages static
+                            analysis methodologies coupled with machine learning and ascertains how based on static
+                            program structure of tasks, device assignments should be made at runtime. This methodology
+                            helps in bypassing the requirement for profiling based offline execution time analysis thus
+                            making it applicable in an online scheduling scenario. We model applications as data
+                            parallel task graphs using the OpenCL programming model leveraging its device independent
+                            portability feature. The scheduling algorithms (list and clustering) consider both
+                            coarse-grained (where operations of kernels are mapped in its entirety to a device) and
+                            fine-grained mapping decisions (where read, write and execute operations are interleaved in
+                            parallel).
+
+
+
+                        </p>
+                        <div>
+                            <img alt="DAG scheduling" loading="lazy" src="../hpc/images/website_DAG.png" />
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="cps-panel" id="adas">
+                <h2>Intelligent ADAS task management on heterogeneous automotive architecture</h2>
+                <div class="cps-topic">
+                    <div id="proj1-description">
+                        <p>
+                            An ADAS system constitutes multiple object detection pipelines that process sensor data
+                            periodically leveraging state of the art Deep Neural Networks (DNNs) and Convolutional
+                            Neural Networks(CNNs). The pipelines are used to detect objects in the vicinity and
+                            accordingly dispatch commands to other vehicular subsystems such as park assist, anti-lock
+                            braking systems etc. for taking relevant actions. Therefore, there exists a natural
+                            requirement for real time guarantees for executing these object detection pipelines.
+                            Furthermore, such pipelines possess time varying dynamic FPS requirements dictated by
+                            different driving contexts. Given the set of ADAS detection workloads, designing automotive
+                            computing solutions with the ability to sustain the maximum FPS requirements of all
+                            detection pipelines simultaneously may lead to over-provisioning of resources on a
+                            restricted memory architecture, and also increased power consumption and thermal aging of
+                            the heterogeneous platform.<br /><br />
+
+                            The present work proposes an intelligent runtime system which can manage the mapping and
+                            scheduling of ADAS detection pipelines in next-generation automotive embedded platforms in a
+                            self-learning fashion so that the time varying dynamic detection requirements of existing
+                            pipelines are efficiently managed while maintaining real time guarantees. Since
+                            investigating every possible mapping decision imposes a considerably large searchspace of
+                            decisions to be evaluated for finding an optimal solution,we design Reinforcement Learning
+                            based schemes for predicting task-device mapping decisions for each pipeline subject to
+                            dynamic FPS requirements over time.
+
+                        </p>
+                        <div>
+                            <img alt="adas block diagram" loading="lazy" src="../hpc/images/adas.jpg" />
+                            <br /><br />
+                            <h3>
+                                <a href="https://www.qualcomm.com/invention/research/university-relations/innovation-fellowship/winners"
+                                    rel="noopener noreferrer" target="_blank"> Winner of Qualcomm Innovation Fellowship
+                                    Challenge, India 2018-2019</a>
+                            </h3>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="cps-panel" id="thermal">
+                <h2>Thermal aware scheduling in heterogeneous embedded platform</h2>
+                <div class="cps-topic">
+                    <div id="proj4-description">
+                        <p>
+
+                            Modern mobile platforms are equipped with heterogeneous multiprocessor system-on-chip
+                            (MPSoC) where the architecture is becoming increasingly complex and heterogeneous having
+                            multiple compute elements with varying compute capabilities. They can include multicore
+                            big-LITTLE CPUs, accelerators capable of general-purpose computing like graphic processing
+                            units (GPUs), and field programmable gate arrays (FPGAs) or digital signal processor (DSP).
+                            Increasingly smaller chip size and functional complexity leads to increase in the power
+                            density which in turn results in chip overheating which degrades its reliability, and may
+                            risk physical safety. Due to the absence of active cooling measures in such mobile
+                            platforms, thermal constraints are much more stringent . Thus, in recent times
+                            temperature-aware resource scheduling that can maintain on-chip thermal constraints as well
+                            as application timing constraints has become a key system design objective in heterogeneous
+                            embeded platform with varying compute elements. We are actively researching on efficent
+                            scheduling mechanisms that can determine optimal or near-optimal assignment of tasks to
+                            devices with multiple control values of the thermal features in heterogeneous embedded
+                            processors having multiple constraints such as meeting deadline, power enveloping etc.
+
+
+                        </p>
+                        <div>
+                            <img alt="thermalOverview" loading="lazy" src="../hpc/images/ThermalOverview.png" />
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="cps-panel" id="pyschedcl">
+                <h2>PySchedCL: Python based Scheduling framework for OpenCL applications</h2>
+                <div class="cps-topic">
+                    <p id="tool-description">
+
+                        In the past few years, OpenCL has emerged as a widely used parallel programming standard for
+                        high perfor-
+                        mance computing on heterogeneous platforms comprising processors of widely varying
+                        architectures.
+                        The programming standard offers program portability across an array of
+                        different processor architectures e.g., general purpose (CPU), data parallel (GPU), task
+                        parallel (CELL/B.E.) etc. The OpenCL API provides the programmer with a
+                        vast array of options to write data-parallel programs efficiently for heterogeneous
+                        architectures. However there exists a steep learning curve in learning the low level directives
+                        offered by the
+                        OpenCL API completely. In addition to getting acquainted with the API, the programmer is
+                        burdened with the
+                        task of ascertaining target device characteristics and writing efficient code for utilizing the
+                        varied
+                        processing elements in the heterogeneous system to their complete potential. Our framework is
+                        based on <thead>
+                            the PyOpenCL python package and provides user friendly abstractions over the underlying API
+                            for designing
+                            efficient solutions much faster.
+
+                            <p id="tool-description0">
+
+                                The primary goal of PySchedCL is to provide a platform for rapid prototyping of
+                                high performance applications as well as a research tool for experimenting various
+                                scheduling and mapping policies
+                                of multiple OpenCL applications for different heterogeneous platforms. The framework
+                                leverages a kernel specification scheme that specifies
+                                information regarding the host side management for the execution of an OpenCL kernel.
+                                Given the corresponding specification
+                                file for a kernel, the framework is capable of distributing the computation across the
+                                devices of the target heterogeneous architecture. <br />
+                            </p>
+                            <p id="tool-description1">
+                                The salient features of the framework is represented in the following figure and
+                                discussed below.
+                            </p>
+                            <ol id="tool-description2">
+                                <li>The framework is capable of scheduling a set of independent OpenCL kernels (with
+                                    their specification files) provided as input.
+                                </li>
+                                <li> The framework comprises a static analysis frontend capable of extracting program
+                                    features that will
+                                    distribute the computation across available devices in the heterogeneous platform.
+                                </li>
+                                <li>serve in designing efficient heuristic functions for optimal mapping of kernels to
+                                    devices. </li>
+                                <li> In addition to the static analysis frontend, the framework provides a robust
+                                    scheduling backend that
+                                    is capable of automatically managing OpenCL runtime parameters while intelligently
+                                    scheduling
+                                    data parallel workloads across the different processors of the heterogeneous
+                                    architecture.
+                                </li>
+                            </ol>
+                            <p id="tool-description3">
+                                The current version of PySchedCL provides a scheduling engine that may be leveraged for
+                                the following tasks.
+                            </p>
+                            <ol id="tool-description4">
+                                <li> Partitioning an OpenCL kernel across multiple CPU and GPU device(s). </li>
+                                <li> Scheduling a set of independent OpenCL kernels across multiple devices </li>
+                                <li> Designing runtime scheduling heuristics that leverage optimal partitioning
+                                    information of individual OpenCL kernels. </li>
+                                <li> Utilities for carrying out extensive experimentation and evaluation of scheduling
+                                    policies .</li>
+                            </ol>
+                            <p id="tool-description5">
+                                In addition to the above tasks, the tool provides a rich API and an extensive
+                                documentation for extending the current capabilities of the framework with ease.
+                                <img alt="about img" loading="lazy" src="../hpc/images/pyschedcl.png" />
+                            </p>
+                            <div id="more-button">
+                                <span class="restricted-resource">LEARN
+                                    MORE (available upon request)</span>
+                            </div>
+                            <!---<div>
+                                <div>
+                                    <div>
+                                        <div>
+                                            <h1><span>Our Testbeds</span></h1>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <div>
+                                            <h2> Hardware <span></span></h2>
+                                        </div>
+                                        <div>
+                                            <p>
+                                            </p>
+                                            <ul>
+                                                <li> Cluster </li>
+                                                <ul>
+                                                    <li>1 Master Node and 3 Compute nodes connected via Infiniband</li>
+                                                    <li>Master node: Intel Xeon E5-2650V4 CPU and AMD FirePro S7150 GPU
+                                                    </li>
+                                                    <li>Compute node(s): Intel Xeon E5-2650V4 CPU and a NVIDIA Tesla K40
+                                                        GPU</li>
+                                                </ul>
+                                                <li>Odroid XU4
+                                                    <ul>
+                                                        <li> Quad-core ARM Cortex-A7 CPU</li>
+                                                        <li> Quad-core ARM Cortex-A15 CPU</li>
+                                                        <li> ARM Mali-T628 GPU </li>
+                                                    </ul>
+                                                </li>
+                                                <li>Snapdragon 820</li>
+                                                <ul>
+                                                    <li> Quad-core Qualcomm Kryo CPU </li>
+                                                    <li> Qualcomm Adreno 530 GPU </li>
+                                                    <li> Qualcomm Hexagon 680 DSP </li>
+                                                </ul>
+                                                <li>NXP S32V234 Vision Processor</li>
+                                                <ul>
+                                                    <li> Quad Cortex-A53 CPU </li>
+                                                    <li> 3D GPU (GC3000) </li>
+                                                </ul>
+                                                <li>NVIDIA Jetson Nano Developer Kit</li>
+                                                <ul>
+                                                    <li> Quad-core ARM A57 CPU </li>
+                                                    <li> 128-core NVIDIA Maxwell GPU </li>
+                                                </ul>
+                                            </ul>
+                                        </div>
+                                        <div>
+                                            <img alt="cluster" loading="lazy" src="../hpc/images/cluster.jpg" />
+                                            <br />
+                                            <img alt="embedded boards" loading="lazy" src="../hpc/images/setup.jpg" />
+                                        </div>
+                                    </div>
+                                </div>
+                            </div> --->
+                            <br /><br />
+                        </thead>
+                    </p>
+                </div>
+            </section>
+            <section class="cps-panel" id="testbeds">
+                <h2>Our Testbeds — Hardware</h2>
+                <div class="cps-topic">
+                    <div>
+                        <div>
+                            <h2> Hardware <span></span></h2>
+                        </div>
+                        <div>
+                            <p>
+                            </p>
+                            <ul>
+                                <li> Cluster </li>
+                                <ul>
+                                    <li>1 Master Node and 3 Compute nodes connected via Infiniband</li>
+                                    <li>Master node: Intel Xeon E5-2650V4 CPU and AMD FirePro S7150 GPU </li>
+                                    <li>Compute node(s): Intel Xeon E5-2650V4 CPU and a NVIDIA Tesla K40 GPU</li>
+                                </ul>
+                                <li>Odroid XU4
+                                    <ul>
+                                        <li> Quad-core ARM Cortex-A7 CPU</li>
+                                        <li> Quad-core ARM Cortex-A15 CPU</li>
+                                        <li> ARM Mali-T628 GPU </li>
+                                    </ul>
+                                </li>
+                                <li>Snapdragon 820</li>
+                                <ul>
+                                    <li> Quad-core Qualcomm Kryo CPU </li>
+                                    <li> Qualcomm Adreno 530 GPU </li>
+                                    <li> Qualcomm Hexagon 680 DSP </li>
+                                </ul>
+                                <li>NXP S32V234 Vision Processor</li>
+                                <ul>
+                                    <li> Quad Cortex-A53 CPU </li>
+                                    <li> 3D GPU (GC3000) </li>
+                                </ul>
+                                <li>NVIDIA Jetson Nano Developer Kit</li>
+                                <ul>
+                                    <li> Quad-core ARM A57 CPU </li>
+                                    <li> 128-core NVIDIA Maxwell GPU </li>
+                                </ul>
+                            </ul>
+                        </div>
+                        <div>
+                            <img alt="cluster" loading="lazy" src="../hpc/images/cluster.jpg" />
+                            <br />
+                            <img alt="embedded boards" loading="lazy" src="../hpc/images/setup.jpg" />
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+    <footer>
+        <div class="wrap footer">
+            <div><strong>HiPRC Lab</strong>
+                <p>Department of Computer Science & Engineering<br>Indian Institute of Technology Kharagpur<br>West
+                    Bengal, India – 721302</p>
+            </div>
+            <div><span class="footer-social-icons"
+                    style="display:inline-flex;align-items:center;gap:10px;vertical-align:middle;line-height:1"><a
+                        href="mailto:hiprc@googlegroup.com" title="Email" aria-label="Email HiPRC Lab"
+                        style="display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;vertical-align:middle">
+                        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+                            <rect width="24" height="24" rx="4" fill="#EA4335" />
+                            <path d="M4 7H20V17H4ZM4 7L12 13L20 7" fill="none" stroke="white" stroke-width="1.8"
+                                stroke-linejoin="round" />
+                        </svg></a><a
+                        href="https://www.facebook.com/people/Hiprc-High-Performance-Real-time-Computing-Lab-IIT-Kharagpur/100063831824649/"
+                        title="Facebook" aria-label="HiPRC Facebook page" target="_blank" rel="noopener noreferrer"
+                        style="display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;vertical-align:middle">
+                        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+                            <rect width="24" height="24" rx="4" fill="#1877F2" />
+                            <path fill="white"
+                                d="M14 24V14h3l.5-4H14V8c0-1 .3-2 2-2h2V2.5C17 2.2 16 2 15 2c-3 0-5 2-5 5v3H7v4h3v10z" />
+                        </svg></a><a href="https://www.linkedin.com/in/soumyajit-dey-8a07b711/" title="LinkedIn"
+                        aria-label="Dr. Soumyajit Dey - LinkedIn" target="_blank" rel="noopener noreferrer"
+                        style="display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;vertical-align:middle">
+                        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+                            <rect width="24" height="24" rx="3" fill="#0A66C2" />
+                            <path fill="white"
+                                d="M4 9h3.5v11H4zM5.75 3.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM10 9h3.4v1.5c.7-1.2 1.9-1.9 3.4-1.9 3.2 0 4.2 2 4.2 5V20h-3.5v-5.7c0-1.5-.3-2.7-1.9-2.7s-2.1 1.3-2.1 2.7V20H10z" />
+                        </svg></a></span>
+                <p>© HiPRC Lab, IIT Kharagpur</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

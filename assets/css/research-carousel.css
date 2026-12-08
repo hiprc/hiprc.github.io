@@ -1,0 +1,54 @@
+/* Research hero carousel: scoped to the three installed pages. */
+.hero.cps-hero.hc-hero {
+ position:relative; isolation:isolate; display:grid; align-items:center;
+ min-height:clamp(320px,30vw,440px); padding:48px 0 94px;
+ background:#0f172a; overflow:hidden;
+}
+.hc-hero > .wrap {position:relative; z-index:1; text-align:center; pointer-events:none;}
+.hc-hero > .wrap h1,.hc-hero > .wrap .eyebrow {
+ width:fit-content; max-width:100%; margin:0 auto; padding:8px 18px;
+ background:rgba(15,23,42,.91); overflow-wrap:anywhere;
+}
+.hc-hero > .wrap .eyebrow {border-radius:10px 10px 0 0; color:#67e8f9;}
+.hc-hero > .wrap h1 {font-size:clamp(28px,4vw,54px); color:#fff; border-radius:10px;}
+.hc-hero .cps-visuals.hiprc-carousel {position:absolute; inset:0; display:block; margin:0; min-width:0;}
+.hc-hero .hc-window {position:absolute; inset:0; overflow:hidden;}
+.hc-hero .hc-track {display:flex; height:100%; transition:transform .55s ease;}
+.hc-hero .hc-track figure {position:relative; flex:0 0 100%; min-width:0; height:100%; margin:0; padding:0; border:0; border-radius:0; background:#0f172a;}
+.hc-hero .hc-track img {display:block; width:100%; height:100% !important; max-height:none; object-fit:contain; margin:0; border-radius:0; background:transparent; opacity:.83;}
+.hc-hero .hc-track figcaption {position:absolute; bottom:38px; left:50%; transform:translateX(-50%); max-width:88%; width:max-content; padding:5px 12px; border-radius:6px; background:#0f172aeb; color:white; text-align:center; font-size:14px; overflow-wrap:anywhere;}
+.hc-hero .hc-controls {position:absolute; bottom:8px; left:50%; transform:translateX(-50%); display:flex; align-items:center; gap:3px; padding:0 8px; border-radius:20px; background:#0f172ad9; z-index:3;}
+.hc-hero button.hc-dot {display:grid; place-items:center; width:24px; height:24px; padding:0; border:0; background:transparent;}
+.hc-hero button.hc-dot::after {content:''; width:10px; height:10px; border:1px solid white; border-radius:50%;}
+.hc-hero button.hc-dot[aria-current=true]::after {background:white;}
+.hc-hero .hc-arrow {position:absolute; top:50%; transform:translateY(-50%); z-index:3; width:44px; height:44px; padding:0; display:grid; place-items:center; border:1px solid #94a3b8; border-radius:50%; background:#0f172ae8; color:white; font-size:32px; line-height:1;}
+.hc-hero .hc-prev {left:12px;} .hc-hero .hc-next {right:12px;}
+.hc-hero button:focus-visible {outline:3px solid #67e8f9; outline-offset:2px;}
+@media(max-width:600px){.hero.cps-hero.hc-hero{min-height:320px;padding:38px 0 100px}.hc-hero > .wrap{width:calc(100% - 100px)}.hc-hero > .wrap h1{font-size:clamp(24px,6vw,32px);padding:8px}.hc-hero .hc-arrow{width:36px;height:36px;font-size:26px}.hc-hero .hc-prev{left:5px}.hc-hero .hc-next{right:5px}.hc-hero .hc-track figcaption{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.hc-hero .hc-track{transition:none}}
+
+/* Keep both navigation arrows above the stationary heading. */
+.hc-hero .cps-visuals.hiprc-carousel {z-index:auto;}
+.hc-hero .hc-arrow {z-index:5; cursor:pointer;}
+.hc-hero .hc-controls {z-index:5;}
+.hc-hero .hc-prev {left:clamp(8px,2vw,32px);}
+.hc-hero .hc-next {right:clamp(8px,2vw,32px);}
+.hc-hero .hc-track {will-change:transform;}
+
+/* ===== Remove unnecessary carousel heading labels ===== */
+
+.hc-hero > .wrap .eyebrow {
+    display: none !important;
+}
+
+.hc-hero > .wrap h1 {
+    margin: 0 auto;
+    border-radius: 10px;
+}
+
+
+/* HiPRC blurred slide backgrounds */
+.hc-hero .hc-track figure {overflow:hidden; isolation:isolate; background:transparent !important;}
+.hc-hero .hc-track .hc-blur {position:absolute; inset:-24px; background-size:cover; background-position:center; background-repeat:no-repeat; filter:blur(22px); pointer-events:none; z-index:0;}
+.hc-hero .hc-track figure > img {position:relative; z-index:1; opacity:1 !important; object-fit:contain !important;}
+.hc-hero .hc-track figcaption {z-index:2;}

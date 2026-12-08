@@ -1,0 +1,76 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>An automated building thermal model generator and HVAC control performance simulation tool | HiPRC</title><link rel="stylesheet" href="../assets/css/style.css?v=20261201-tools"><link rel="stylesheet" href="../assets/css/research.css"><script defer src="../assets/js/main.js"></script>    
+
+    <!-- HiPRC Global Favicon -->
+    <link rel="icon" href="../images/logo/small-hiprc-logo.png?v=20261128">
+    <link rel="shortcut icon" href="../images/logo/small-hiprc-logo.png?v=20261128">
+    
+<link rel="stylesheet" href="../assets/css/research-topics.css?v=2">
+<script src="../assets/js/research-topics.js?v=2" defer></script>
+<link rel="stylesheet" href="../assets/css/content-protection.css?v=1">
+<script src="../assets/js/content-protection.js?v=1" defer></script>
+<script src="../assets/js/research-topic-layout.js?v=2" defer></script>
+</head><body><a class="skip" href="#main">Skip to content</a><header class="header"><div class="wrap nav"><a class="brand" href="../index.html"><img src="../images/logo/hiprc-logo2.png" alt="HiPRC Lab"><span>HiPRC <small>IIT Kharagpur</small></span></a><button id="menu" aria-expanded="false" aria-controls="links">Menu</button><nav id="links" aria-label="Main navigation"><a href="../index.html">Home</a><a href="../people.html">People</a><a href="../research.html" aria-current="page">Research</a><a href="../publications.html">Publications</a><a href="../projects.html">Projects</a><a href="../HiPR_Research_Tools.html">Tools</a><a href="../demos.html">Demos</a><a href="../conferences.html">Talks / Posters</a><a href="../contact.html">Contact</a></nav><button id="theme" aria-label="Toggle dark mode" aria-pressed="false">◐</button></div></header><main id="main"><section class="hero cps-hero"><div class="wrap"><p class="eyebrow">HiPRC / Research</p><h1>An automated building thermal model generator and HVAC control performance simulation tool</h1></div></section><div class="wrap section cps-content"><nav class="cps-crumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> / <a href="../research.html">Research</a> / <a href="smart-grid.html">Smart Grid</a></nav><section class="cps-panel"><h2>Overview</h2><div class="cps-topic"><div>
+<p><span>
+
+				The efficiency of HVAC control design depends on the accuracy of the building thermal model. However, the accuracy of such model depends on the detailed architectural knowledge of the building. Given the current landscape of available building performance simulation tools and technologies, there is possibly a lack of integration between building specification tools and building energy consumption analysis tools. In order to minimize the difference between the estimated thermal energy consumption of buildings and real-time measurements of the same, the thermal models used in building energy simulators need to be faithful representations of real building structures. Moreover, creating a building description is non-trivial for a system level co-design and simulation expert, potentially an HVAC designer working for a building operator.
+
+				In order to address this issue, we provide an automated building thermal model generator interface as part of our tool framework which can take building descriptions, as input, in gbXML which is an industry standard format used by popular building design tools to store designs created by building architects. In that way, our framework can interface with popular building design and modeling tools, generate detailed thermal models from gbXML data and make them available for demand allocation aware HVAC control design. In prior works in the domain of energy efficient building HVAC simulation, the idea of co-designing the building resource allocation and HVAC control algorithm is not explored as part of a unified CAD flow. This is exactly where the present work assumes significance.
+
+				</span></p>
+</div><img alt="HVAC" loading="lazy" src="../grid/images/toolflow.jpeg"/></div></section><section class="cps-panel"><h2>Inputs</h2><div class="cps-topic"><div id="proj1-description">
+<p> 
+
+								Building Architectural Specification[<span class="restricted-resource">Sample Format (available upon request)</span>]
+							</p>
+<p> 
+								HVAC System Design Information[<span class="restricted-resource">Sample Format (available upon request)</span>]
+							</p>
+<p> 
+								Building Usage Demands[<span class="restricted-resource">Sample Format (available upon request)</span>]
+							</p>
+</div></div></section><section class="cps-panel"><h2>Outputs</h2><div class="cps-topic"><div id="proj2-description">
+<p> 
+
+								Demand to Zone Allocation[<span class="restricted-resource">Sample Format (available upon request)</span>]
+							</p>
+<p> 
+								Building Temperature Control Statistics
+							</p>
+<p> 
+								HVAC Power Requirement &amp; Energy Consumption Statistics
+							</p>
+</div></div></section><section class="cps-panel"><h2>Software Dependency</h2><div class="cps-topic"><div id="proj3-description">
+<p> 
+									Python 2.7
+							</p>
+<p> 
+									Matlab (checked with R2015b, may compatible with newer version)
+							</p>
+<p> 
+									UPPAAL CORA (<a href="http://people.cs.aau.dk/~adavid/cora/introduction.html">Install</a>)
+							</p>
+<p> 
+									OpenModelica (<a href="https://openmodelica.org/">Install</a>)	
+							</p>
+</div></div></section><section class="cps-panel"><h2>Tool FLow</h2><div class="cps-topic"><div id="proj4-description">
+<p>
+<ul>
+<li>
+										We provide a front-end parser (<span class="restricted-resource">Sample Code (available upon request)</span>) which takes as input building information stored in a industry standard building description schema gbXML (<span class="restricted-resource">Sample Building Architecture (available upon request)</span>, <span class="restricted-resource">Description (available upon request)</span>). Using this as input our tool automatically generates building thermal models encoded in the Modelica language (<span class="restricted-resource">Sample Output (available upon request)</span>). These building thermal models can be simulated (required model like Room, Partition_EX, Partition_IN etc. See <a href="grid-downloads.html">Download</a> ) in the open source OpenModelica environment. In that way, our framework can process the design storage format of many well known building architecture design tools.
+									</li>
+<br/>
+<li>
+										In the next step, the Modelica based building thermal model is combined with an HVAC model in order to create a closed-loop system model. The HVAC model is generated by integrating available AHU components from the Openmodelica ‘Building library’ with the generated building thermal model.
+									</li>
+<br/>
+<li> 
+										Using the Building Usage Demands and HVAC System Design Information, the tool generates LPTA models (<span class="restricted-resource">Sample Model (available upon request)</span>, <span class="restricted-resource">Query (available upon request)</span>, <span class="restricted-resource">Command (available upon request)</span>) for cost optimal reachability analysis in the UPPAAL CORA environment. The output of this phase is the Zone occupancy information which is used to calculate the interval based building load and on/off schedule of AHUs.
+									</li>
+<br/>
+<li>
+										We provide a front-end parser (<span class="restricted-resource">Sample Code (available upon request)</span>) which takes as input building After cooling load assignment to different thermal zones, the tool extracts the dynamical system equations from the Modelica model and generates the underlying plant model which is used for control design using suitable MATLAB routines.
+									</li>
+</ul>
+</p>
+</div></div></section><p><a href="grid-downloads.html">Tool downloads</a></p><p><a class="button" href="smart-grid.html">← Back to Smart Grid</a></p></div></main><footer><div class="wrap footer"><div><strong>HiPRC Lab</strong><p>Department of Computer Science & Engineering<br>Indian Institute of Technology Kharagpur<br>West Bengal, India – 721302</p></div><div><span class="footer-social-icons" style="display:inline-flex;align-items:center;gap:10px;vertical-align:middle;line-height:1"><a href="mailto:hiprc@googlegroup.com" title="Email" aria-label="Email HiPRC Lab" style="display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;vertical-align:middle"> <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="4" fill="#EA4335"/><path d="M4 7H20V17H4ZM4 7L12 13L20 7" fill="none" stroke="white" stroke-width="1.8" stroke-linejoin="round"/></svg></a><a href="https://www.facebook.com/people/Hiprc-High-Performance-Real-time-Computing-Lab-IIT-Kharagpur/100063831824649/" title="Facebook" aria-label="HiPRC Facebook page" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;vertical-align:middle"> <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="4" fill="#1877F2"/><path fill="white" d="M14 24V14h3l.5-4H14V8c0-1 .3-2 2-2h2V2.5C17 2.2 16 2 15 2c-3 0-5 2-5 5v3H7v4h3v10z"/></svg></a><a href="https://www.linkedin.com/in/soumyajit-dey-8a07b711/" title="LinkedIn" aria-label="Dr. Soumyajit Dey - LinkedIn" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;vertical-align:middle"> <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="3" fill="#0A66C2"/><path fill="white" d="M4 9h3.5v11H4zM5.75 3.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM10 9h3.4v1.5c.7-1.2 1.9-1.9 3.4-1.9 3.2 0 4.2 2 4.2 5V20h-3.5v-5.7c0-1.5-.3-2.7-1.9-2.7s-2.1 1.3-2.1 2.7V20H10z"/></svg></a></span><p>© HiPRC Lab, IIT Kharagpur</p></div></div></footer>
+</body></html>

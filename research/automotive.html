@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>Automotive Systems | HiPRC</title>
+	<link rel="stylesheet" href="../assets/css/style.css?v=20261201-tools">
+	<link rel="stylesheet" href="../assets/css/research.css">
+	<script defer src="../assets/js/main.js"></script>
+
+	<!-- HiPRC Global Favicon -->
+	<link rel="icon" href="../images/logo/small-hiprc-logo.png?v=20261128">
+	<link rel="shortcut icon" href="../images/logo/small-hiprc-logo.png?v=20261128">
+	
+	<link rel="stylesheet" href="../assets/css/research-topics.css?v=2">
+	<script src="../assets/js/research-topics.js?v=2" defer></script>
+<link rel="stylesheet" href="../assets/css/content-protection.css?v=1">
+<script src="../assets/js/content-protection.js?v=1" defer></script>
+<script src="../assets/js/research-topic-layout.js?v=2" defer></script>
+</head>
+
+<body><a class="skip" href="#main">Skip to content</a>
+	<header class="header">
+		<div class="wrap nav"><a class="brand" href="../index.html"><img src="../images/logo/hiprc-logo2.png"
+					alt="HiPRC Lab"><span>HiPRC <small>IIT Kharagpur</small></span></a><button id="menu"
+				aria-expanded="false" aria-controls="links">Menu</button>
+			<nav id="links" aria-label="Main navigation"><a href="../index.html">Home</a><a
+					href="../people.html">People</a><a href="../research.html" aria-current="page">Research</a><a
+					href="../publications.html">Publications</a><a href="../projects.html">Projects</a><a href="../HiPR_Research_Tools.html">Tools</a><a
+					href="../demos.html">Demos</a><a href="../conferences.html">Talks / Posters</a><a
+					href="../contact.html">Contact</a></nav><button id="theme" aria-label="Toggle dark mode"
+				aria-pressed="false">◐</button>
+		</div>
+	</header>
+	<main id="main">
+		<section class="hero cps-hero">
+			<div class="wrap">
+				<p class="eyebrow">HiPRC / Research</p>
+				<h1>Automotive Systems</h1>
+			</div>
+		</section>
+		<div class="wrap section cps-content">
+			<nav class="cps-crumb" aria-label="Breadcrumb"><a href="../index.html">Home</a> / <a
+					href="../research.html">Research</a> / Automotive Systems</nav>
+			<section class="cps-panel">
+				<h2>Research overview</h2>
+				<p>Automotive system consists of multiple subsystems and standalone Electronic Control Units (ECUs)
+					overlooking functionality
+					of each subsystem is gradually replaced by a E/E System Architecture of distributed system of ECUs
+					networked together to fulfil the application requirement. Automotive industry is also adapting
+					and working continuously to meet the regulatory safety standards. With the advent of futuristic
+					innovations like Electric vehicle, Connected car, Self-driving Advanced Driver-Assistance Systems,
+					the complexity of the system, number of ECUs and in-vehicle networking is increasing exponentially.
+					We are working on various problems
+					related to distributed system scheduling, networking,
+					verification and validation with Hardware in Loop (HIL) in the automotive domain.</p>
+			</section>
+			<div class="cps-visuals">
+				<figure><img src="../images/rts/fullcar.png" alt="Automotive system">
+					<figcaption>Automotive system</figcaption>
+				</figure>
+				<figure><img src="../images/rts/intraVehicularNetwork.jpg" alt="In-vehicle network">
+					<figcaption>In-vehicle network</figcaption>
+				</figure>
+			</div>
+			<h2>Research Topics</h2>
+			<section class="cps-panel" id="topic-1">
+				<h3>Formal verification of automotive network routing and scheduling</h3>
+				<div class="cps-topic">
+					<p>
+						Automotive system consists of distributed system interconnected by an in-vehicle network
+						with different technologies. Depending upon the routing and the traffic the messages have
+						different latencies.
+						To guarentee the functionality of critical software task it is essential to formally verify the
+						latency to ensure the
+						stability.
+					</p><img alt="architecture" loading="lazy" src="../images/rts/arch.png" />
+				</div>
+			</section>
+			<section class="cps-panel" id="topic-2">
+				<h3>Safety and robustness analysis of automotive safety-critical software</h3>
+				<div class="cps-topic">
+					<p>A contemporary vehicle can be thought of as a collection of cyber-physical systems (CPS) working
+						together to provide <strong>(i)</strong> safety and comfort to the occupants,
+						<strong>(ii)</strong> efficient performance in terms reduced energy consumption and
+						<strong>(iii)</strong> entertainment as well. However, this have only been possible at cost of
+						more attack surfaces. Ample number of literature can be found where researchers have exploited
+						these attack surfaces to launch <a
+							href="https://rtcl.eecs.umich.edu/rtclweb/assets/publications/2016/ktcho_busoff_CCS_16.pdf">denial-of-service
+						</a>, <a
+							href="https://users.ece.cmu.edu/~vsekar/Teaching/Spring20/18731/reading/Autosec1.pdf">false
+							data injection</a>, <a href="https://ieeexplore.ieee.org/document/1386610">replay</a>
+						attacks. We focus on developing verification methods that analyse if automotive CPSs ensure
+						safety in the presence of an adversary.
+					</p><img alt="auto" loading="lazy" src="../images/rts/auto.jpg" />
+				</div>
+			</section>
+			<section class="cps-panel" id="topic-3">
+				<h3>Lightweight security mechanism design for automotive CPS</h3>
+				<div class="cps-topic">
+					<p>The safety critical control softwares (for example <a
+							href="https://en.wikipedia.org/wiki/Electronic_stability_control">Vehicle Stability Control
+						</a>, <a
+							href="https://en.wikipedia.org/wiki/Anti-lock_braking_system#:~:text=An%20anti%2Dlock%20braking%20system,contact%20with%20the%20road%20surface.">Anti-lock
+							Braking System </a>, <a href="https://en.wikipedia.org/wiki/Adaptive_cruise_control">
+							Adaptive Cruise Control </a> etc) in a modern-day car need to operate in real time.
+						Moreover, connectivity to internet via various open ports have made these in-vehicle control
+						systems vulnerable to both outside and inside attackers. Due to limited communication bandwidth
+						and light weight nature of the Electronic Control Units (ECU) of a car, it is infeasible to
+						secure every packet transmitted among the ECUs. In such cases, light weight <a
+							href="https://www.cs.unc.edu/~reiter/papers/2011/TISSEC2.pdf"> residue-based detectors </a>
+						where anomalies are detected based on some pre-defined threshold, seem a promising solution.
+						However, they suffer from false alarms. We work on designing such light weight intelligent
+						attack detectors leveraging the concept of residue-based detectors that would ensure
+						identification of even small attack effort as well as reduction of false alarm (for example <a
+							href="https://ieeexplore.ieee.org/document/9116211"> variable threshold-based detector</a>)
+						in distributed automotive CPSs. </p><img alt="threshold" loading="lazy"
+						src="../images/rts/threshold.png" />
+				</div>
+			</section>
+			<section class="cps-panel" id="topic-4">
+				<h3>Connected Vehicle Safety and Security</h3>
+				<div class="cps-topic">
+					<p>Existing research suggests that a huge set of vulnerabilities exist in future connected car
+						(platoon) scenarios which reduces the security of autonomous vehicular maneuvers. Protection
+						primitives are difficult to design since a significant number of automotive engineering issues
+						interplay with each other. To address this problem, we propose developing a multi-layer secure
+						control and monitoring
+						framework for connected vehicles, with the following main objectives.
+					</p>
+					<ol>
+						<li>Attack detection and monitoring algorithm design for secure automotive platoon control</li>
+						<li>Embedded ECU based prototyping for secure monitors</li>
+						<li>AUTOSAR compliant intrusion monitoring software implementation</li>
+						<li>System Testing and Evaluation under attack scenarios in Hardware-In-Loop systems</li>
+					</ol>
+					<p>
+						Find more details at the project's <a href="mmv.html" rel="noopener noreferrer"
+							target="_blank">official site.</a>
+						<!-- link MMV project's homepage here -->
+					</p><img alt="flowchart" loading="lazy" src="../images/rts/OBJECTIVE_flowchart.png" />
+				</div>
+			</section>
+			<section class="cps-panel" id="topic-perception-security">
+
+				<h2>Perception Pipeline Security</h2>
+
+				<p>
+					An Indo-US collaborative research project focused on
+					enhancing the security, safety, and resilience of
+					connected and autonomous vehicles through secure
+					collaborative perception, adversarial attack mitigation,
+					safe controller synthesis, and attack-aware real-time
+					scheduling.
+				</p>
+
+				<a href="coad.html">Explore CoAD Project →</a>
+
+			</section>
+			<h2>Research Facilities</h2>
+			<section class="cps-panel">
+				<h3>Hardware</h3>
+				<div class="cps-topic">
+					<ul>
+						<li>Infineon Tricore Starter Kit TC2xx</li>
+						<li>Infineon Tricore Evaluation Kit TC3xx</li>
+						<li>Infineon Ethernet Gateway Evaluation Board</li>
+						<li>ETAS Desk Labcar</li>
+						<li>Zynq FPGA board</li>
+						<li>Lauterbach Debugger</li>
+					</ul><img src="../images/rts/etaslabcar.jpg" alt="ETAS Desk Labcar" loading="lazy">
+				</div>
+			</section>
+			<section class="cps-panel">
+				<h3>Software</h3>
+				<div class="cps-topic">
+					<ul>
+						<li>ETAS-INCA Calibration Software</li>
+						<li>ETAS-AUTOSAR</li>
+						<li>ETAS-COSYM</li>
+						<li>Tasking Compiler</li>
+						<li>IPG Carmaker (Office and HIL version)</li>
+					</ul>
+				</div>
+			</section>
+		</div>
+	</main>
+	<footer>
+		<div class="wrap footer">
+			<div><strong>HiPRC Lab</strong>
+				<p>Department of Computer Science & Engineering<br>Indian Institute of Technology Kharagpur<br>West
+					Bengal, India – 721302</p>
+			</div>
+			<div><span class="footer-social-icons"
+					style="display:inline-flex;align-items:center;gap:10px;vertical-align:middle;line-height:1"><a
+						href="mailto:hiprc@googlegroup.com" title="Email" aria-label="Email HiPRC Lab"
+						style="display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;vertical-align:middle">
+						<svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+							<rect width="24" height="24" rx="4" fill="#EA4335" />
+							<path d="M4 7H20V17H4ZM4 7L12 13L20 7" fill="none" stroke="white" stroke-width="1.8"
+								stroke-linejoin="round" />
+						</svg></a><a
+						href="https://www.facebook.com/people/Hiprc-High-Performance-Real-time-Computing-Lab-IIT-Kharagpur/100063831824649/"
+						title="Facebook" aria-label="HiPRC Facebook page" target="_blank" rel="noopener noreferrer"
+						style="display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;vertical-align:middle">
+						<svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+							<rect width="24" height="24" rx="4" fill="#1877F2" />
+							<path fill="white"
+								d="M14 24V14h3l.5-4H14V8c0-1 .3-2 2-2h2V2.5C17 2.2 16 2 15 2c-3 0-5 2-5 5v3H7v4h3v10z" />
+						</svg></a><a href="https://www.linkedin.com/in/soumyajit-dey-8a07b711/" title="LinkedIn"
+						aria-label="Dr. Soumyajit Dey - LinkedIn" target="_blank" rel="noopener noreferrer"
+						style="display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;vertical-align:middle">
+						<svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+							<rect width="24" height="24" rx="3" fill="#0A66C2" />
+							<path fill="white"
+								d="M4 9h3.5v11H4zM5.75 3.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM10 9h3.4v1.5c.7-1.2 1.9-1.9 3.4-1.9 3.2 0 4.2 2 4.2 5V20h-3.5v-5.7c0-1.5-.3-2.7-1.9-2.7s-2.1 1.3-2.1 2.7V20H10z" />
+						</svg></a></span>
+				<p>© HiPRC Lab, IIT Kharagpur</p>
+			</div>
+		</div>
+	</footer>
+	
+</body>
+
+</html>

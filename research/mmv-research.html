@@ -1,0 +1,210 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Research objectives | HiPRC MMV</title><link rel="stylesheet" href="../assets/css/style.css?v=20261201-tools"><link rel="stylesheet" href="../assets/css/research.css"><link rel="stylesheet" href="../assets/css/mmv.css"><script defer src="../assets/js/main.js"></script>    
+
+    <!-- HiPRC Global Favicon -->
+    <link rel="icon" href="../images/logo/small-hiprc-logo.png?v=20261128">
+    <link rel="shortcut icon" href="../images/logo/small-hiprc-logo.png?v=20261128">
+    
+<link rel="stylesheet" href="../assets/css/content-protection.css?v=1">
+<script src="../assets/js/content-protection.js?v=1" defer></script>
+<script src="../assets/js/research-topic-layout.js?v=2" defer></script>
+</head><body><a class="skip" href="#main">Skip to content</a><header class="header"><div class="wrap nav"><a class="brand" href="../index.html"><img src="../images/logo/hiprc-logo2.png" alt="HiPRC Lab"><span>HiPRC <small>IIT Kharagpur</small></span></a><button id="menu" aria-expanded="false" aria-controls="links">Menu</button><nav id="links" aria-label="Main navigation"><a href="../index.html">Home</a><a href="../people.html">People</a><a href="../research.html" aria-current="page">Research</a><a href="../publications.html">Publications</a><a href="../projects.html">Projects</a><a href="../HiPR_Research_Tools.html">Tools</a><a href="../demos.html">Demos</a><a href="../conferences.html">Talks / Posters</a><a href="../contact.html">Contact</a></nav><button id="theme" aria-label="Toggle dark mode" aria-pressed="false">◐</button></div></header><main id="main"><section class="hero cps-hero"><div class="wrap"><p class="eyebrow">HiPRC / Automotive / MMV</p><h1>Research objectives</h1></div></section><div class="wrap section cps-content mmv-content"><nav class="cps-crumb"><a href="../index.html">Home</a> / <a href="../research.html">Research</a> / <a href="automotive.html">Automotive</a> / MMV</nav><nav class="mmv-nav" aria-label="Project pages"><a href="mmv.html">Overview</a><a href="mmv-research.html" aria-current="page">Research</a><a href="mmv-publications.html">Publications</a><a href="mmv-contact.html">Research Team</a><a href="../demos.html#mmv">Demos</a></nav>
+
+
+<nav aria-label="On this page" class="mmv-toc">
+<a href="#obj1"><b>Attack detection and monitoring algorithm design for secure automotive platoon control</b></a>
+<ul>
+<li><a href="#obj1.1">Automated CV simulation tool-chain based on VENTOS for Simulation level validation for multi-node automotive 
+          platooning EE architecture under false data injection attack</a></li>
+<li><a href="#obj1.2">Attack detection algorithm design for single node automotive EE architecture under false data injection</a></li>
+<li> <a href="#obj1.3">Computer-Aided Design (CAD) Framework for Simulation level validation for single node automotive EE architecture 
+          under false data injection attack</a></li>
+<li><a href="#obj1.4">Attack detection algorithm design for automotive platooning EE architecture</a></li>
+</ul>
+<a href="#obj2"><b>System Testing and Evaluation under attack scenarios in Hardware-In-Loop systems</b></a>
+<ul>
+<li><a href="#obj2.1">Virtual software-in-loop (SIL) testing of adaptive cruise control (ACC) system designed for light-duty vehicles 
+          in Carmaker 8.0</a></li>
+<li><a href="#obj2.2">Real-time hardware-in-loop (HIL) emulation of adaptive cruise control (ACC) system (for single node) under 
+          bus-off attack and detection in controller area network (CAN) protocol</a></li>
+<li><a href="#obj2.3">Development of a platoon test-bed that consists of race cars capable of performing autonomous maneuvers</a></li>
+<ol>
+<li><a href="#obj2.3.1">Mapping and Localisation</a></li>
+<li><a href="#obj2.3.2">Path Planning and Tracking</a></li>
+<li><a href="#obj2.3.3">End-to-End Learning</a></li>
+<li><a href="#obj2.3.4">Cooperative Adaptive Cruise Control</a></li>
+</ol>
+</ul>
+<a href="#obj3"><b>AUTOSAR compliant intrusion monitoring software implementation</b></a>
+<ul>
+<li><a href="#obj3">AUTOSAR compliant wrapper design for security monitoring algorithms in single node automotive EE
+          architecture</a></li>
+</ul>
+<a href="#obj4"><b>Embedded ECU based prototyping for secure monitors</b></a>
+<ul>
+<li><a href="#obj4">Implementation of security monitoring algorithms for single node automotive EE architecture in Infineon Tricore
+          ECUs</a></li>
+<li><a href="#obj4">Implementation of of security monitoring algorithms for single node automotive EE architecture in Ganet ECUs</a></li>
+</ul>
+<a href="#plan"><b>Future Plan</b></a>
+</nav>
+
+<div class="mmv-body">
+<h2 class="header" id="obj1">Attack detection and monitoring algorithm design for secure automotive platoon control</h2>
+<img alt="cad flowchart" loading="lazy" src="../mmv/images/cad_flowchart.png"/>
+<div class="cps-panel" id="obj1.1">
+<h2>Automated CV simulation tool-chain based on VENTOS for Simulation level validation for multi-node 
+          automotive platooning EE architecture under false data injection attack</h2>
+          automated tool-chain has been built on top of an existing connected vehicle simulation tool, VENTOS, 
+          for CV traffic. The outline of the proposed tool-chain is given below. The proposed tool-chain can be 
+          used to generate sequences of false data (attack vectors) for any type of platoon structure. It also 
+          provides a visual simulation of that attack vector on the underlying platoon structure to simulate such 
+          an attack on a platoon where i) each vehicle's dynamics can be customized, ii) the platoon topology can 
+          be defined. This enables us to investigate the different vulnerable situations designed for different 
+          such system dynamics and CV topologies. Customizable vehicle dynamics can be further leveraged for the 
+          development of control-theoretic attack detectors. 
+      </div>
+<img alt="false data injection" class="image" loading="lazy" src="../mmv/images/false data injection.png"/>
+<div class="cps-panel" id="obj1.2">
+<h2>Attack detection algorithm design for single node automotive EE architecture under false data injection</h2>
+        The ideal target to inject a false data injection attack (FDIA) in an automotive EE architecture is the 
+        controller area network or CAN bus because it is used by most of the safety-critical control loops in a 
+        vehicle. Lack of any security schemes makes CAN protocol vulnerable to such attacks as well. A message 
+        ID that an FDI attacker intends to falsify is called the victim message and the electronic control unit 
+        (ECU) that is responsible for transmitting the victim message is called victim ECU. The first step of FDIA 
+        is achieved by sending the victim ECU to the CAN bus to bus-off. The following figure demonstrates the 
+        phases of bus-off (step 1, 2, 3). Following the disconnection of the actual ECU the attacker is able to send 
+        falsified messages that replaces the victim messages.
+      </div>
+<img alt="busOFF detection" class="image" loading="lazy" src="../mmv/images/busOFF_detection.png"/>
+<div class="cps-panel" id="obj1.3">
+<h2>Computer-Aided Design (CAD) Framework for Simulation level validation for single node automotive EE 
+          architecture under false data injection attack</h2>
+        Computer-aided design (CAD) framework has been developed for estimating the vulnerability of automotive 
+        CPSs. Outline of the proposed framework is given in the below figure. We have considered a model-based 
+        representation of safety-critical automotive controllers and monitoring systems working in a closed loop 
+        with vehicle dynamics and verified their safety and robustness with respect to false data injection attacks. 
+        The proposed framework tries to find out which sensor and/or actuation signal is vulnerable by generating 
+        stealthy and successful attacks using a formal method-based counterexample guided abstraction refinement 
+        (CEGAR) process. Software tool for basic attack vector generation of simple linearized automotive control 
+        loops has been made ready. We intend to make a structured methodology to visualize the effect of the formally 
+        synthesized attack vectors that are designed to violate specific system properties and how to counter them.
+      </div>
+<img alt="SingleNodeVeification" class="image" loading="lazy" src="../mmv/images/SingleNodeVeification.png"/>
+<div class="cps-panel" id="obj1.4">
+<h2>Attack detection algorithm design for automotive platooning EE architecture</h2>
+        A preliminary version of a detection mechanism to detect false data injection (FDI) attacks on a platoon 
+        has been developed. Each vehicle's state x consists of position (s), velocity, (v) and acceleration (a)
+        They communicate their states to their neighbor vehicles. The tool-chain, described in the previous step, 
+        considers an attack model where an attacker falsifies a vehicle's state while the state is being communicated. 
+      </div>
+<img alt="platoon" class="image" loading="lazy" src="../mmv/images/platoon.png"/>
+<img alt="detectionOnPlatoon" class="image" loading="lazy" src="../mmv/images/detectionOnPlatoon.png"/>
+<hr/>
+<h2 class="header" id="obj2">System Testing and Evaluation under attack scenarios in Hardware-In-Loop systems</h2>
+<div class="cps-panel" id="obj2.1">
+<h2>Virtual software-in-loop (SIL) testing of adaptive cruise control (ACC) system designed for light-duty 
+          vehicles in Carmaker 8.0</h2>
+          In car simulation software Carmaker 8.0, we have built a cruise control model for a single car. We 
+          design the controller in Simulink which is connected to the plant in Carmaker. The actuation of 
+          control signal on the vehicle's longitudinal dynamics is visualized on Carmaker (Fig. 8) where on 
+          input of any constant speed, the controller will make the car move with that specific velocity.  
+          This facilitates the design and validates our own controller.
+      </div>
+<img alt="carmaker cc" loading="lazy" src="../mmv/images/carmaker_cc.png"/>
+<img alt="simulink cc" loading="lazy" src="../mmv/images/simulink_cc.png"/>
+<div class="cps-panel" id="obj2.2">
+<h2>Real-time hardware-in-loop (HIL) emulation of adaptive cruise control (ACC) system (for single node) 
+          under bus-off attack and detection in controller area network (CAN) protocol</h2>
+          We first successfully implemented CAN bus-off attack on an Infineon ECU in closed loop with an ETAS 
+          Labcar RTPC emulating an ACC system. The attacker is implemented in an Arduino Uno interfaced with 
+          the CAN bus using Sparkfun CAN shield. The following figure demonstrates how the closed-loop behaves 
+          under the bus-off attack followed by the FDIA. On application of our aperiodic control execution-based 
+          detection algorithm, the bus-off attack is eventually detected and the closed loop stabilizes under the 
+          aperiodic control execution. 
+      </div>
+<img alt="hil bus off" class="image" loading="lazy" src="../mmv/images/hil_bus_off.png"/>
+<div class="cps-panel" id="obj2.3">
+<h2>Development of a platoon test-bed that consists of race cars capable of performing autonomous maneuvers</h2>
+        For the purpose of conducting rigorous analysis upon implementation of attack, detection and mitigation 
+        algorithms, a test bed has been developed, consisting of four one-tenth scale race cars. Utilising the onboard processors, 
+        sensors and actuators, makes it capable of running modern algorithms in the discipline of AI, Deep Learning, Computer Vision 
+        and a lot more. 
+      </div>
+<img alt="main" class="image" loading="lazy" src="../mmv/images/main.png"/>
+<div class="cps-panel" id="obj2.3.1">
+<h2>Simultaneous Localisation and Mapping (SLAM)</h2>
+<img alt="slam" class="image" loading="lazy" src="../mmv/images/slam.png"/>
+</div>
+<div class="cps-panel">
+<h2>Adaptive Monte Carlo Localisation (AMCL)</h2>
+<img alt="amcl" class="image" loading="lazy" src="../mmv/images/amcl.png"/>
+</div>
+<div>
+<div class="cps-panel" id="obj2.3.2">
+<h2>Waypoint Following</h2>
+</div>
+<div class="cps-panel">
+<h2>Local Path Planning</h2>
+</div>
+<div class="cps-panel">
+<h2>Global Path Planning</h2>
+</div>
+</div>
+<img alt="waypoint follow" loading="lazy" src="../mmv/images/waypoint_follow.png"/>
+<div class="cps-panel" id="obj2.3.3">
+<h2>End-to-End Learning</h2>
+<img alt="end-to-end" class="image" loading="lazy" src="../mmv/images/end-to-end.png"/>
+</div>
+<div class="cps-panel" id="obj2.3.4">
+<h2>Cooperative Adaptive Cruise Control (CACC)</h2>
+        A vehicle-to-vehicle communication network is created using a python socket library which allows cars 
+        to transmit and receive data using the processor's IP address. This is achieved via client and server 
+        scripts running as threads running in each car according to the decided network topology. A car sends 
+        its state (acceleration, velocity, position, orientation) to the cars connected to it. Based on the state, 
+        the control actions are calculated for safe maneuvers in a connected vehicle platoon.
+      </div>
+<img alt="car patoon side" class="image" loading="lazy" src="../mmv/images/car_patoon_side.jpg"/>
+<hr/>
+<h2 class="header" id="obj3">AUTOSAR compliant intrusion monitoring software implementation</h2>
+<div class="cps-panel">
+<img alt="work in progress" loading="lazy" src="../mmv/images/work_in_progress.gif"/>
+<h2>Work In Progress</h2>
+</div>
+<hr/>
+<h2 class="header" id="obj4">Embedded ECU based prototyping for secure monitors</h2>
+<div class="cps-panel">
+<img alt="work in progress" loading="lazy" src="../mmv/images/work_in_progress.gif"/>
+<h2>Work In Progress</h2>
+</div>
+<hr/>
+<div class="cps-panel" id="plan">
+<h2>Future Plan</h2>
+<ol>
+<li> In case of vehicle platoons, a stealthy attacker is likely to have registered itself as a 
+            legitimate member of the platoon. Therefore, certification-based authentication can be fooled. Attacker 
+            vehicles can send false data to the platoon members to initiate collision or reduce traffic throughput 
+            without creating any suspicions. Threshold-based anomaly detectors are widely used to detect such false 
+            data. In this regard, we plan the following two works: </li> <br/>
+<ol type="A">
+<li>We will explore the statistical change detection methods (like, chi-square, CUSUM, etc.) to 
+                    determine the suitable threshold for the attack detector while considering the distributed nature 
+                    of attacks in the platoon.</li> <br/>
+<li>Further, we also plan to make the detection more robust against intelligent attackers by framing 
+                    a two-player game between the attacker and detector. Both the attacker and detector agents learn the 
+                    environment and each other's strategies using standard RL policies. The objective of the attacker would 
+                    be to stealthily falsify the communication data to violate safety/performance goals as early as possible. 
+                    Whereas, the detector's objective would be catching the intelligent attacker before the latter succeeds.</li>
+</ol> <br/>
+<li> In cooperative adaptive cruise control (CACC), the vehicles in a platoon use NN-based image processing along 
+            with other sensor data to gather information about their surroundings. With this information, NN-based controllers 
+            intelligently maneuver the platoon vehicles. Data falsification attacks can hamper the safety of such controllers. 
+            We plan to evaluate the safety of the NN-based controllers in presence of data falsification attacks leveraging 
+            reachability analysis. This can serve as a mitigation strategy against data falsification attacks.</li> <br/>
+<li>Our final goal would be implementing the proposed control-theoretic detection and robust mitigation methods 
+            on hardware-in-loop real-time setup as well as a small-scale platoon setup using f1/10 vehicle chassis.</li>
+</ol>
+</div>
+</div>
+
+</div></main><footer><div class="wrap footer"><div><strong>HiPRC Lab</strong><p>Department of Computer Science & Engineering<br>Indian Institute of Technology Kharagpur<br>West Bengal, India – 721302</p></div><div><span class="footer-social-icons" style="display:inline-flex;align-items:center;gap:10px;vertical-align:middle;line-height:1"><a href="mailto:hiprc@googlegroup.com" title="Email" aria-label="Email HiPRC Lab" style="display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;vertical-align:middle"> <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="4" fill="#EA4335"/><path d="M4 7H20V17H4ZM4 7L12 13L20 7" fill="none" stroke="white" stroke-width="1.8" stroke-linejoin="round"/></svg></a><a href="https://www.facebook.com/people/Hiprc-High-Performance-Real-time-Computing-Lab-IIT-Kharagpur/100063831824649/" title="Facebook" aria-label="HiPRC Facebook page" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;vertical-align:middle"> <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="4" fill="#1877F2"/><path fill="white" d="M14 24V14h3l.5-4H14V8c0-1 .3-2 2-2h2V2.5C17 2.2 16 2 15 2c-3 0-5 2-5 5v3H7v4h3v10z"/></svg></a><a href="https://www.linkedin.com/in/soumyajit-dey-8a07b711/" title="LinkedIn" aria-label="Dr. Soumyajit Dey - LinkedIn" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;vertical-align:middle"> <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="3" fill="#0A66C2"/><path fill="white" d="M4 9h3.5v11H4zM5.75 3.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM10 9h3.4v1.5c.7-1.2 1.9-1.9 3.4-1.9 3.2 0 4.2 2 4.2 5V20h-3.5v-5.7c0-1.5-.3-2.7-1.9-2.7s-2.1 1.3-2.1 2.7V20H10z"/></svg></a></span><p>© HiPRC Lab, IIT Kharagpur</p></div></div></footer>
+</body></html>
