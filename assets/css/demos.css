@@ -77,3 +77,18 @@
         margin-top: 35px !important;
     }
 }
+/* Separation between project demonstrations */
+
+#coad,
+#isac {
+    margin-top: 0 !important;
+    padding-top: 60px !important;
+    scroll-margin-top: 90px;
+}
+
+@media (max-width: 768px) {
+    #coad,
+    #isac {
+        padding-top: 35px !important;
+    }
+}
