@@ -996,3 +996,14 @@ html[data-theme="dark"] header.header .brand img {
         font-size: 22px;
     }
 }
+/* =========================================
+   HiPRC Classic Light Theme
+   ========================================= */
+
+html:not([data-theme="dark"]) {
+    --bg: #EBDBCD;
+}
+
+html:not([data-theme="dark"]) body {
+    background-color: #EBDBCD !important;
+}
