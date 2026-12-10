@@ -299,3 +299,25 @@ main details {
         max-height: 300px !important;
     }
 }
+/* Back to CPS navigation button */
+
+.cps-return {
+    margin-top: 32px;
+    margin-bottom: 40px;
+}
+
+.cps-return-button {
+    display: inline-flex;
+    align-items: center;
+    padding: 12px 20px;
+    background: #2563eb;
+    color: #ffffff !important;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none !important;
+    transition: background 0.2s ease;
+}
+
+.cps-return-button:hover {
+    background: #1d4ed8;
+}
