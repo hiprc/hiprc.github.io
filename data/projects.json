@@ -26,5 +26,13 @@
     "link": "research/isac.html",
     "label": "ISAC Platooning",
     "sponsor": "Ericsson"
+  },
+  {
+    "title": "Exploring Formal Methods for Smart Grid Privacy and Security",
+    "description": "A DST-sponsored project at IIT Kharagpur applying formal methods, reinforcement learning and control theory to smart grid privacy and security, covering privacy-preserving smart metering, privacy-aware real-time pricing, and the synthesis and detection of stealthy attacks on grid frequency control.",
+    "link": "research/smart-grid-project.html",
+    "label": "Smart Grid project",
+    "sponsor": "DST",
+    "status": "Completed"
   }
 ]
