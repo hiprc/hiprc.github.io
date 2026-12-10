@@ -1126,3 +1126,22 @@ html:not([data-theme="dark"]) #research-opportunities {
     border: 1px solid #DCC2A7 !important;
     border-radius: 14px !important;
 }
+/* HiPRC logo - Dark mode styling */
+
+html[data-theme="dark"] header.header .brand {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+html[data-theme="dark"] header.header .brand img {
+    background: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    outline: none !important;
+
+    mix-blend-mode: normal !important;
+
+    filter: drop-shadow(0 0 2px rgba(180, 220, 255, 0.35));
+}
