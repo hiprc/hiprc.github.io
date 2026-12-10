@@ -261,3 +261,11 @@ html[data-theme="dark"] .demo-sidebar nav a {
         grid-template-columns: 1fr;
     }
 }
+/* Spacing between DSY and SGPS demonstrations */
+
+/* Consistent spacing between project demonstrations */
+
+.demo-page #sgps {
+    margin-top: 32px !important;
+    scroll-margin-top: 100px;
+}
