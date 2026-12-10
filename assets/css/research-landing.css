@@ -49,3 +49,26 @@ html:not([data-theme="dark"]) #research-in-action {
     background: #EADACB !important;
     background-image: none !important;
 }
+
+/* CPS Application subsection */
+
+.cps-application-links {
+    margin-top: 16px;
+    padding-top: 14px;
+    border-top: 1px solid var(--line);
+}
+
+.cps-application-links h4 {
+    font-size: 16px;
+    font-weight: 700;
+    margin: 0 0 10px;
+}
+
+.cps-application-links .topic-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    border-top: none;
+    padding-top: 0;
+    margin-top: 0;
+}
