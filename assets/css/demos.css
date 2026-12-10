@@ -269,3 +269,12 @@ html[data-theme="dark"] .demo-sidebar nav a {
     margin-top: 32px !important;
     scroll-margin-top: 100px;
 }
+/* Consistent scroll alignment for all demo sections */
+
+.demo-page #mmv,
+.demo-page #coad,
+.demo-page #isac,
+.demo-page #dsy,
+.demo-page #sgps {
+    scroll-margin-top: 100px !important;
+}

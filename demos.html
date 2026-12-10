@@ -13,6 +13,7 @@
     <link rel="icon" href="images/logo/small-hiprc-logo.png?v=20261128">
     <link rel="shortcut icon" href="images/logo/small-hiprc-logo.png?v=20261128">
     <link rel="stylesheet" href="assets/css/demos.css?v=20261208-sidebar-v2">
+    <link rel="stylesheet" href="assets/css/demos.css?v=20261210-scroll-fix">
     <!--<link rel="stylesheet" href="assets/css/demos.css?v=20261208-beige-v5">-->
     <link rel="stylesheet" href="assets/css/content-protection.css?v=1">
     <link rel="stylesheet" href="assets/css/demos.css?v=20261210-sgps-spacing">
@@ -44,7 +45,7 @@
                     <a href="#coad">CoAD</a>
                     <a href="#isac">ISAC</a>
                     <a href="#dsy">DSY</a>
-<a href="#sgps">SGPS</a>
+                    <a href="#sgps">SGPS</a>
                 </nav>
             </aside>
 
@@ -416,47 +417,43 @@
 
                     </section>
 
-<!-- SGPS Demonstrations -->
-<section id="sgps"
-         aria-label="SGPS demonstrations"
-         style="scroll-margin-top: 100px;">
+                    <!-- SGPS Demonstrations -->
+                    <section id="sgps" aria-label="SGPS demonstrations" style="scroll-margin-top: 100px;">
 
-    <h2>Exploring Formal Methods for Smart Grid Privacy and Security - SGPS</h2>
+                        <h2>Exploring Formal Methods for Smart Grid Privacy and Security - SGPS</h2>
 
-    <div class="demo-grid">
+                        <div class="demo-grid">
 
-        <article class="demo-card">
-            <h3>Demonstration 1</h3>
+                            <article class="demo-card">
+                                <h3>Demonstration 1</h3>
 
-            <iframe loading="lazy"
-                src="https://drive.google.com/file/d/1SdYp181vUTj6XBV3nD8vSsODepUOIm5m/preview"
-                title="SGPS Demonstration 1"
-                allowfullscreen>
-            </iframe>
+                                <iframe loading="lazy"
+                                    src="https://drive.google.com/file/d/1SdYp181vUTj6XBV3nD8vSsODepUOIm5m/preview"
+                                    title="SGPS Demonstration 1" allowfullscreen>
+                                </iframe>
 
-            <a href="https://drive.google.com/file/d/1SdYp181vUTj6XBV3nD8vSsODepUOIm5m/preview"
-               target="_blank" rel="noopener noreferrer">
-                Open video separately ↗
-            </a>
-        </article>
+                                <a href="https://drive.google.com/file/d/1SdYp181vUTj6XBV3nD8vSsODepUOIm5m/preview"
+                                    target="_blank" rel="noopener noreferrer">
+                                    Open video separately ↗
+                                </a>
+                            </article>
 
-        <article class="demo-card">
-            <h3>Demonstration 2</h3>
+                            <article class="demo-card">
+                                <h3>Demonstration 2</h3>
 
-            <iframe loading="lazy"
-                src="https://drive.google.com/file/d/188SjChlpzOyD1QlgY4Nhkq-KcL7HljIW/preview"
-                title="SGPS Demonstration 2"
-                allowfullscreen>
-            </iframe>
+                                <iframe loading="lazy"
+                                    src="https://drive.google.com/file/d/188SjChlpzOyD1QlgY4Nhkq-KcL7HljIW/preview"
+                                    title="SGPS Demonstration 2" allowfullscreen>
+                                </iframe>
 
-            <a href="https://drive.google.com/file/d/188SjChlpzOyD1QlgY4Nhkq-KcL7HljIW/preview"
-               target="_blank" rel="noopener noreferrer">
-                Open video separately ↗
-            </a>
-        </article>
+                                <a href="https://drive.google.com/file/d/188SjChlpzOyD1QlgY4Nhkq-KcL7HljIW/preview"
+                                    target="_blank" rel="noopener noreferrer">
+                                    Open video separately ↗
+                                </a>
+                            </article>
 
-    </div>
-</section>
+                        </div>
+                    </section>
 
                 </div>
             </div>
@@ -496,6 +493,73 @@
             </div>
         </div>
     </footer>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const demoIds = ["mmv", "coad", "isac", "dsy", "sgps"];
+
+            function scrollToDemo(id, behavior = "smooth") {
+
+                const section = document.getElementById(id);
+                const header = document.querySelector("header.header");
+
+                if (!section) return;
+
+                const headerHeight = header ? header.offsetHeight : 80;
+                const offset = headerHeight + 24;
+
+                const position =
+                    section.getBoundingClientRect().top +
+                    window.scrollY - offset;
+
+                window.scrollTo({
+                    top: Math.max(0, position),
+                    behavior: behavior
+                });
+            }
+
+            demoIds.forEach(function (id) {
+
+                document.querySelectorAll('a[href="#' + id + '"]')
+                    .forEach(function (button) {
+
+                        button.addEventListener("click", function (event) {
+
+                            event.preventDefault();
+
+                            history.pushState(null, "", "#" + id);
+
+                            scrollToDemo(id);
+
+                        });
+
+                    });
+            });
+
+            // Handle direct links from individual project pages
+            window.addEventListener("load", function () {
+
+                const id = window.location.hash.substring(1);
+
+                if (demoIds.includes(id)) {
+                    scrollToDemo(id, "instant");
+                }
+
+            });
+
+            // Handle browser back and forward navigation
+            window.addEventListener("popstate", function () {
+
+                const id = window.location.hash.substring(1);
+
+                if (demoIds.includes(id)) {
+                    scrollToDemo(id, "instant");
+                }
+
+            });
+
+        });
+    </script>
 </body>
 
 </html>
