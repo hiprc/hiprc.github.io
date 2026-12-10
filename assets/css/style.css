@@ -1253,3 +1253,29 @@ html[data-theme="dark"] header.header .brand img {
         font-size: 12px !important;
     }
 }
+
+/* Funding partner links - preserve original card styling */
+
+.partners .partner-card-link {
+    display: contents;
+    color: inherit !important;
+    text-decoration: none !important;
+    cursor: pointer;
+}
+
+.partners > div {
+    position: relative;
+}
+
+.partners .partner-card-link::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    cursor: pointer;
+}
+
+.partners > div:focus-within {
+    outline: 2px solid #2563eb;
+    outline-offset: 3px;
+}
