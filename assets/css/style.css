@@ -1279,3 +1279,51 @@ html[data-theme="dark"] header.header .brand img {
     outline: 2px solid #2563eb;
     outline-offset: 3px;
 }
+/* =========================================
+   HiPRC Theme-Based Scrollbar
+   ========================================= */
+
+/* Light theme */
+:root {
+    --scrollbar-track: #e8d9c9;
+    --scrollbar-thumb: #b5a08b;
+    --scrollbar-hover: #90765e;
+}
+
+/* Dark theme */
+html[data-theme="dark"] {
+    --scrollbar-track: #0f172a;
+    --scrollbar-thumb: #475569;
+    --scrollbar-hover: #60a5fa;
+}
+
+/* Firefox */
+* {
+    scrollbar-width: thin;
+    scrollbar-color: var(--scrollbar-thumb)
+                     var(--scrollbar-track);
+}
+
+/* Chrome, Edge and Safari */
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--scrollbar-track);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--scrollbar-thumb);
+    border: 2px solid var(--scrollbar-track);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--scrollbar-hover);
+}
+
+::-webkit-scrollbar-corner {
+    background: var(--scrollbar-track);
+}
