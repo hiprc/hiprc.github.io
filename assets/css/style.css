@@ -1327,3 +1327,29 @@ html[data-theme="dark"] {
 ::-webkit-scrollbar-corner {
     background: var(--scrollbar-track);
 }
+/* =========================================
+   HiPRC Global Link Hover Effect
+   ========================================= */
+
+:root {
+    --link-hover-color: #2563eb;
+}
+
+html[data-theme="dark"] {
+    --link-hover-color: #22d3ee;
+}
+
+/* Smooth colour transition */
+a {
+    transition: color 0.2s ease;
+}
+
+/* Remove underline on hover */
+a:hover {
+    text-decoration: none !important;
+}
+
+/* Change text link colour on hover */
+a:not([class*="btn"]):not([class*="button"]):not(.brand):hover {
+    color: var(--link-hover-color) !important;
+}
